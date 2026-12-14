@@ -1,0 +1,414 @@
+// Recovered from GeoComplySDK (iOS) protobuf-objc 4.x descriptors (runtime 40311).
+// Field numbers/types/names are exact from GPBMessageFieldDescription tables [S];
+// proto field names are snake_case of the ObjC camelCase names (GPB convention) [S/G].
+// No enums are used by these messages (enum-like values are int32/string).
+syntax = "proto3";
+
+package risksentry;  // [G] package name not stored in descriptors
+
+message RiskSentryInnerRequest {  // ObjC class RiskSentryInnerRequest
+  message AppInfo {  // ObjC class RiskSentryInnerRequest_AppInfo
+    message Permissions {  // ObjC class RiskSentryInnerRequest_AppInfo_Permissions
+      bool coarse_location = 1;
+      bool fine_location = 2;
+      bool background_location = 3;
+      string geolocation = 4;
+    }
+    string application_id = 1;
+    string version_code = 2;
+    string version_name = 3;
+    string build = 4;
+    bool is_extension = 5;
+    string user_agent = 6;
+    string web_browser = 7;
+    RiskSentryInnerRequest.AppInfo.Permissions permissions = 8;
+  }
+  message CommonFields {  // ObjC class RiskSentryInnerRequest_CommonFields
+    int64 start = 1;
+    int64 end = 2;
+    int32 duration = 3;
+    int32 err_code = 4;
+    string err_msg = 5;
+  }
+  message ConnectedWifiData {  // ObjC class RiskSentryInnerRequest_ConnectedWifiData
+    RiskSentryInnerRequest.CommonFields metrics = 1;
+    string bssid = 2;
+    string ssid = 3;
+    string standard = 4;
+    string security_type = 5;
+    bool is_metered = 6;
+    string passpoint_fqdn = 7;
+    int32 ap_mlo_link_id = 8;
+    string ap_mld_mac_address = 9;
+    int32 link_speed = 10;
+    int32 tx_link_speed = 11;
+    int32 rx_link_speed = 12;
+    string country = 13;
+    int32 station_count = 14;
+    int32 channel_utilization = 15;
+    int32 available_admission_capacity = 16;
+    int32 max_number_spatial_streams = 17;
+    string vendor_oui = 18;
+  }
+  message DeviceConnectionType {  // ObjC class RiskSentryInnerRequest_DeviceConnectionType
+    string type = 1;
+    bool is_roaming = 2;
+    int64 timestamp = 3;
+  }
+  message DeviceInfo {  // ObjC class RiskSentryInnerRequest_DeviceInfo
+    string device_uuid = 1;
+    string device_name = 2;
+    string timezone = 3;
+    string timezone_format = 4;
+    int32 timezone_offset = 5;
+    repeated string languages = 6;
+    string language = 7;
+    string time_iso = 8;
+    string time_format = 9;
+    int64 time_elapse = 10;
+  }
+  message EncryptionInfo {  // ObjC class RiskSentryInnerRequest_EncryptionInfo
+    string error = 1;
+    bool is_encrypted = 2;
+  }
+  message FileSystemInfo {  // ObjC class RiskSentryInnerRequest_FileSystemInfo
+    message FileEntry {  // ObjC class RiskSentryInnerRequest_FileSystemInfo_FileEntry
+      string name = 1;
+      string created_at = 2;
+      string modified_at = 3;
+      int64 size = 4;
+      string type = 5;
+      int64 system_number = 6;
+      int64 file_number = 7;
+      bool hidden = 8;
+    }
+    repeated RiskSentryInnerRequest.FileSystemInfo.FileEntry files = 1;
+  }
+  message GeneralInfo {  // ObjC class RiskSentryInnerRequest_GeneralInfo
+    RiskSentryInnerRequest.OsInfo os_info = 1;
+    RiskSentryInnerRequest.DeviceInfo device_info = 2;
+    RiskSentryInnerRequest.AppInfo app_info = 3;
+    RiskSentryInnerRequest.SdkInfo sdk_info = 4;
+    int64 timestamp = 5;
+  }
+  message HttpMetrics {  // ObjC class RiskSentryInnerRequest_HttpMetrics
+    message Data {  // ObjC class RiskSentryInnerRequest_HttpMetrics_Data
+      RiskSentryInnerRequest.CommonFields metrics = 1;
+      string url = 2; // textformat-custom
+      string http_version = 3; // textformat-custom
+      string tls_version = 4;
+      int32 dns_duration = 5;
+      int32 connect_duration = 6;
+      int32 ssl_duration = 7;
+      int32 response_code = 8;
+      int32 tcp_duration = 9;
+      int32 resource_fetch_type = 10;
+      int32 body_start = 11;
+      bool is_expensive_interface = 12;
+      int32 remote_port = 13;
+      string remote_address = 14;
+      string proxy_service_id = 15;
+      int32 type = 16;
+      int32 result = 17;
+      int32 proxy_code = 18;
+      bool is_proxy = 19;
+      bool is_cellular = 20;
+      bool authenticated = 21;
+      double request_duration = 22;
+      double response_duration = 23;
+      int32 request_to_response_duration = 24;
+      int32 redirect_count = 25;
+      string local_address = 26;
+      int32 local_port = 27;
+      int32 proxy_select_duration = 29;
+      bool reused_connection = 30;
+    }
+    repeated RiskSentryInnerRequest.HttpMetrics.Data data = 1;
+    bool support_okhttp = 2;
+    int64 timestamp = 3;
+  }
+  message InteractionData {  // ObjC class RiskSentryInnerRequest_InteractionData
+    message MouseEvent {  // ObjC class RiskSentryInnerRequest_InteractionData_MouseEvent
+      double ts = 1;
+      double dt = 2;
+      double x = 3;
+      double y = 4;
+      double dx = 5;
+      double dy = 6;
+      double speed = 7;
+      uint32 buttons = 8;
+    }
+    message PointerEvent {  // ObjC class RiskSentryInnerRequest_InteractionData_PointerEvent
+      double ts = 1;
+      double dt = 2;
+      double x = 3;
+      double y = 4;
+      double dx = 5;
+      double dy = 6;
+      double speed = 7;
+      string pointer_type = 8;
+      int32 pointer_id = 9;
+      uint32 buttons = 10;
+      float pressure = 11;
+    }
+    message TouchEvent {  // ObjC class RiskSentryInnerRequest_InteractionData_TouchEvent
+      string tool_type = 1;
+      double radius_x = 2;
+      double radius_y = 3;
+      double radius_tolerance = 4;
+      double received_timestamp = 5;
+      int64 event_age = 6;
+      int32 gesture_recognizers_count = 7;
+      string ui_class = 8;
+      double altitude_angle = 9;
+      int32 tap_count = 10;
+      double ts = 11;
+      double dt = 12;
+      double x = 13;
+      double y = 14;
+      double dx = 15;
+      double dy = 16;
+      double speed = 17;
+      uint32 touches = 18;
+      int32 device_id = 19;
+      string input_device = 20;
+      string device_descriptor = 21;
+      string product_id = 22;
+      string vendor_id = 23;
+      string device_name = 24;
+      int32 input_sources = 25;
+      string motion_event_flags = 26;
+      string is_window_obscured = 27;
+      string is_suspicious = 28;
+      bool has_touchscreen = 29;
+      bool has_mouse = 30;
+      bool has_keyboard = 31;
+    }
+    repeated RiskSentryInnerRequest.InteractionData.TouchEvent touch_events = 1;
+    repeated RiskSentryInnerRequest.InteractionData.MouseEvent mouse_events = 2;
+    repeated RiskSentryInnerRequest.InteractionData.PointerEvent pointer_events = 3;
+  }
+  message LatencyData {  // ObjC class RiskSentryInnerRequest_LatencyData
+    RiskSentryInnerRequest.DeviceConnectionType device_connection_type = 1;
+    RiskSentryInnerRequest.HttpMetrics http_metrics = 2; // textformat-custom
+    RiskSentryInnerRequest.StunMetrics stun_metrics = 3;
+    RiskSentryInnerRequest.WebSocketMetrics web_socket_metrics = 4;
+    RiskSentryInnerRequest.PingMetrics ping_metrics = 5;
+    repeated RiskSentryInnerRequest.LocationData locations = 6;
+    RiskSentryInnerRequest.LinkQualityData link_quality = 7;
+  }
+  message LearnedWords {  // ObjC class RiskSentryInnerRequest_LearnedWords
+    bool learned = 1;
+    int64 timestamp = 2;
+    int32 duration = 3;
+    string hash_value = 4;
+    bool cache = 5;
+    string words = 6;
+  }
+  message LinkQualityData {  // ObjC class RiskSentryInnerRequest_LinkQualityData
+    int32 value = 1;
+    int64 timestamp = 2;
+  }
+  message LocationData {  // ObjC class RiskSentryInnerRequest_LocationData
+    double lat = 1;
+    double lon = 2;
+    double acc = 3;
+    double vertical_acc = 4;
+    double alt = 5;
+    double speed = 6;
+    int64 timestamp = 7;
+    bool is_precise_location = 8;
+    double bearing = 9;
+    double bearing_acc = 10;
+    double msl_alt = 11;
+    double msl_alt_acc = 12;
+    double ellipsoidal_altitude = 13;
+    bool is_produced_by_accessory = 14;
+    bool is_simulated_by_software = 15;
+    int32 sequence = 16;
+    double course_accuracy = 17;
+    double speed_accuracy = 18;
+    double course = 19;
+    string provider = 20;
+  }
+  message LocationHistory {  // ObjC class RiskSentryInnerRequest_LocationHistory
+    repeated RiskSentryInnerRequest.LocationData locations = 1;
+  }
+  message LocationIntegrityScan {  // ObjC class RiskSentryInnerRequest_LocationIntegrityScan
+    bool is_spoofed = 1;
+    string scan_durations = 2;
+    uint32 timeout_count = 3;
+    uint32 denied_count = 4;
+    uint32 same_timestamp_count = 5;
+  }
+  message MobileConnectionType {  // ObjC class RiskSentryInnerRequest_MobileConnectionType
+    string downlink = 1;
+    string downlink_max = 2;
+    string effective_type = 3;
+    string rtt = 4;
+    string save_data = 5;
+    string type = 6;
+  }
+  message NetworkInfo {  // ObjC class RiskSentryInnerRequest_NetworkInfo
+    RiskSentryInnerRequest.MobileConnectionType mobile_connection_type = 1;
+    RiskSentryInnerRequest.DeviceConnectionType device_connection_type = 2;
+  }
+  message NtpData {  // ObjC class RiskSentryInnerRequest_NtpData
+    message Host {  // ObjC class RiskSentryInnerRequest_NtpData_Host
+      string name = 1;
+      string ip = 2;
+      string event = 3;
+      int32 offset = 4;
+      int64 timestamp = 5;
+      int64 ntp_timestamp = 6;
+      string utc_date = 7;
+      string ntp_utc_date = 8;
+      string local_date = 9;
+      string ntp_local_date = 10;
+      int32 ntp_round_trip = 11;
+      int32 dns_time = 12;
+      int32 ip_age = 13;
+    }
+    repeated RiskSentryInnerRequest.NtpData.Host hosts = 1;
+  }
+  message OsInfo {  // ObjC class RiskSentryInnerRequest_OsInfo
+    string os_name = 1;
+    int32 major_version = 2;
+    int32 minor_version = 3;
+    string patch_version = 4;
+    string machine = 5;
+    string kernel_version = 6;
+    string build = 7;
+    string chip = 8;
+    string build_type = 9;
+    string architecture = 10;
+    string build_date = 11;
+    string display_string = 12;
+    int32 api_level = 13;
+  }
+  message PingMetrics {  // ObjC class RiskSentryInnerRequest_PingMetrics
+    message Data {  // ObjC class RiskSentryInnerRequest_PingMetrics_Data
+      RiskSentryInnerRequest.CommonFields metrics = 1;
+      string host = 2;
+      string ip = 3;
+      int32 packet_loss = 4;
+      int32 packets_received = 5;
+      int32 packets_transmitted = 6;
+      float rtt_avg = 7;
+      float rtt_min = 8;
+      float rtt_max = 9;
+      float rtt_mdev = 10;
+      int32 total_time = 11;
+      repeated RiskSentryInnerRequest.PingMetrics.Packet packets = 12;
+    }
+    message Packet {  // ObjC class RiskSentryInnerRequest_PingMetrics_Packet
+      int32 icmp_seq = 1;
+      int32 bytes = 2;
+      float time = 3;
+      int32 ttl = 4;
+    }
+    repeated RiskSentryInnerRequest.PingMetrics.Data ping_data = 1;
+    int64 timestamp = 2;
+  }
+  message RsMetricData {  // ObjC class RiskSentryInnerRequest_RsMetricData
+    RiskSentryInnerRequest.CommonFields license_metrics = 1;
+    RiskSentryInnerRequest.CommonFields config_metrics = 2;
+    RiskSentryInnerRequest.CommonFields submission_metrics = 3;
+    int64 submission_seq = 4;
+    int64 config_fetch_seq = 5;
+    int64 license_fetch_seq = 6;
+    RiskSentryInnerRequest.HttpMetrics license_httpmetrics = 7;
+    RiskSentryInnerRequest.HttpMetrics config_httpmetrics = 8;
+    RiskSentryInnerRequest.HttpMetrics submission_httpmetrics = 9;
+  }
+  message ScreenInfo {  // ObjC class RiskSentryInnerRequest_ScreenInfo
+    string screen = 1;
+  }
+  message SdkInfo {  // ObjC class RiskSentryInnerRequest_SdkInfo
+    string version = 1;
+    string build_number = 2;
+    string build_type = 3;
+    string build_date = 4;
+  }
+  message StunMetrics {  // ObjC class RiskSentryInnerRequest_StunMetrics
+    message Data {  // ObjC class RiskSentryInnerRequest_StunMetrics_Data
+      string stun_ip = 1;
+      string stun_ip_type = 2;
+      string network_type = 3;
+      string url = 4; // textformat-custom
+      string host_ip = 5;
+      string interface = 6;
+      int32 no_dns_duration = 7;
+      RiskSentryInnerRequest.CommonFields metrics = 8;
+    }
+    repeated RiskSentryInnerRequest.StunMetrics.Data stun_data = 1;
+    int64 timestamp = 2;
+  }
+  message VpnData {  // ObjC class RiskSentryInnerRequest_VpnData
+    RiskSentryInnerRequest.CommonFields metrics = 1;
+    int32 connection_status = 2;
+    string protocols = 3;
+  }
+  message WebSocketMetrics {  // ObjC class RiskSentryInnerRequest_WebSocketMetrics
+    message Data {  // ObjC class RiskSentryInnerRequest_WebSocketMetrics_Data
+      RiskSentryInnerRequest.CommonFields metrics = 1;
+      string url = 2; // textformat-custom
+      repeated RiskSentryInnerRequest.WebSocketMetrics.Packet packets = 3;
+    }
+    message Packet {  // ObjC class RiskSentryInnerRequest_WebSocketMetrics_Packet
+      RiskSentryInnerRequest.CommonFields metrics = 1;
+    }
+    repeated RiskSentryInnerRequest.WebSocketMetrics.Data web_socket_data = 1;
+    int64 timestamp = 2;
+  }
+  message WifiApsData {  // ObjC class RiskSentryInnerRequest_WifiApsData
+    message AccessPoint {  // ObjC class RiskSentryInnerRequest_WifiApsData_AccessPoint
+      string bssid = 1;
+      int32 signal_strength = 2;
+      int64 timestamp = 3;
+      int32 frequency = 4;
+      string ssid = 5;
+      string capacities = 6;
+      string standard = 7;
+      string security_types = 8;
+      int32 center_freq0 = 9;
+      int32 center_freq1 = 10;
+      int32 channel_width = 11;
+      int32 is_80211mc_responder = 12; // textformat-custom
+      int32 is_passpoint_network = 13;
+      int32 ap_mlo_link_id = 14;
+    }
+    RiskSentryInnerRequest.CommonFields metrics = 1;
+    repeated RiskSentryInnerRequest.WifiApsData.AccessPoint access_points = 2;
+  }
+  string session_id = 1;
+  string req_id = 2;
+  string akey = 3;
+  string user_id = 4;
+  string config_url = 5; // textformat-custom
+  string config_version = 6;
+  int64 timestamp = 7;
+  string solution = 8;
+  string operator_id = 9;
+  RiskSentryInnerRequest.GeneralInfo general_info = 10;
+  RiskSentryInnerRequest.LatencyData latency_data = 11;
+  RiskSentryInnerRequest.NtpData ntp_data = 12;
+  RiskSentryInnerRequest.LocationHistory location_history = 13;
+  RiskSentryInnerRequest.InteractionData interaction_data = 14;
+  RiskSentryInnerRequest.ScreenInfo screen_info = 15;
+  RiskSentryInnerRequest.NetworkInfo browser_data = 16;
+  RiskSentryInnerRequest.LearnedWords learned_words = 17;
+  RiskSentryInnerRequest.FileSystemInfo file_system_info = 18;
+  RiskSentryInnerRequest.EncryptionInfo encryption_info = 19;
+  RiskSentryInnerRequest.LocationIntegrityScan location_integrity_scan = 20;
+  RiskSentryInnerRequest.WifiApsData wifi_aps_data = 21;
+  RiskSentryInnerRequest.ConnectedWifiData connected_wifi_data = 22;
+  RiskSentryInnerRequest.RsMetricData rs_metric = 23;
+}
+
+message RiskSentryInnerResponse {  // ObjC class RiskSentryInnerResponse
+  string res_id = 1;
+  bool is_suspicious = 2;
+  bool should_reload_config = 3;
+  string solution = 4;
+}

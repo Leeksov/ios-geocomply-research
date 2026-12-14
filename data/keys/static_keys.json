@@ -1,0 +1,28 @@
+{
+  "_source": "GeoComplySDK (iOS arm64) sha256 080d61b9...; recovered statically from constant NSArray/NSNumber 'arr/idx' tables (re/geo/protocol_tools/arr_idx_keys.py)",
+  "geo_packet_v1": {
+    "algorithm": "AES-256-CBC, PKCS7 (CCCrypt op=enc/dec, alg=kCCAlgorithmAES, options=kCCOptionPKCS7Padding, keyLength=32)",
+    "key_ascii": "4rf5KyEjw8cjdisnGieJIUhjjhj5f6z",
+    "key_hex_32": "347266354b79456a7738636a6469736e4769654a4955686a6a686a3566367a00",
+    "key_note": "31 chars copied with getCString:maxLength:33 into a zeroed buffer -> trailing 0x00 is the 32nd key byte",
+    "iv_ascii": "gd74jRE90vVD351R",
+    "built_in": ["-[pcJR1sfDZ(GCGeoPacketProcessor) JS8YRLDspJNX] 0x321a74", "-[ZZAXERknlw7N IzALC79tKfP] 0x181744 (same key/iv, used by sub_660A7C / +[IkQvF3oLK CMQhG_bXgelF])"],
+    "used_by": ["-[gCHo20Xj(GCPackageDataService) KJtSpOsid2q] V1 request", "V1 response + V2 fallback decrypt (sub_37B3D8, sub_43DFE8 -> -[ZOt01iQCpTT7 qfWN8LVzrRGa])"],
+    "confidence": "S (key/IV), E-equivalent check of arr/idx reconstruction pending runtime"
+  },
+  "latency_data": {
+    "algorithm": "AES-256-CBC, PKCS7 (same helper)",
+    "key_ascii": "6uf4xyEyw8cyvkenGkeHkxhabhy2f6z",
+    "iv_ascii": "gn79yuE90vDV761u",
+    "built_in": ["-[WbJlP_oLGXn1(GCLatencyCollector) init] 0x31b16c"],
+    "used_by": "latency data uploads ('Failed to encrypt latency data'; https://logger.geocomply.net/logs?type=latencydata)",
+    "confidence": "S (key/IV), usage G"
+  },
+  "words_hmac": {
+    "algorithm": "HMAC-SHA256, hex output",
+    "key_ascii": "1023456789bedcfa",
+    "built_in": ["-[YpYSsgsIfAd OcubaEGnt] 0x31682c"],
+    "used_by": "hashing of collected word/string lists (learned words hashValue) before upload [G]",
+    "confidence": "S"
+  }
+}

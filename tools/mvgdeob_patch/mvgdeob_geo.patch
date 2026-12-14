@@ -1,0 +1,354 @@
+diff -ru a/mvgdeob/__main__.py b/mvgdeob/__main__.py
+--- a/mvgdeob/__main__.py	2026-12-14 15:27:50
++++ b/mvgdeob/__main__.py	2026-12-14 15:27:50
+@@ -141,6 +141,18 @@
+                            br_records=list(br.values()), overridable=over)
+         cpcs = {p["pc"] for p in cpat}
+         patches = [p for p in patches if p["pc"] not in cpcs] + cpat
++        # csel ladders (multi-way dispatch without a jump table): in-place rewrite
++        taken = {p["pc"] for p in patches}
++        nlad = 0
++        for r in br.values():
++            if r["kind"] != "ladder":
++                continue
++            lp = R.ladder_patches(r, lambda x, t: sc.live_in(x, t, {"block": None}))
++            if lp and not any(pc in taken for pc, *_ in lp):
++                patches += [{"pc": pc, "old": old, "new": new, "why": why, "site": r["pc"]} for pc, old, new, why in lp]
++                taken |= {pc for pc, *_ in lp}
++                nlad += 1
++        log(f"csel ladders: {nlad}/{sum(1 for r in br.values() if r['kind'] == 'ladder')} rewritten")
+         log("opaque predicates: " + str({k: v for k, v in Counter(
+             {k[7:]: v for k, v in sc_stats.items() if k.startswith("opaque_")}).items()}))
+     log(f"patches: {len(patches)} words ({Counter(p['why'] for p in patches)})")
+diff -ru a/mvgdeob/emu.py b/mvgdeob/emu.py
+--- a/mvgdeob/emu.py	2026-12-14 15:27:50
++++ b/mvgdeob/emu.py	2026-12-14 15:27:50
+@@ -18,6 +18,10 @@
+ from .macho import IMPORT_BASE, IMPORT_STRIDE
+ 
+ PAGE = 0x1000
++# fallback fill for the all-ones seed: a canonical user pointer with 16 MiB headroom below 2^47.
++# 0xff.. stack words loaded as pointers straddle 2^64 (or x+disp leaves the 47-bit VA space), the
++# access cannot be mapped and the whole seed run faults -> the site is wrongly left `dynamic`.
++ALT_ONES = 0x7FFFFF000000
+ STACK_BASE = 0x7E0000000000
+ STACK_SIZE = 0x40000
+ STACK_SP = STACK_BASE + STACK_SIZE // 2
+@@ -77,6 +81,7 @@
+             r = random.Random(0x9000 + k)
+             self.seeds.append((0x9000 + k, [r.randrange(0x100000000000, 0x7C0000000000) for _ in REGS],
+                                r.randbytes(STACK_SIZE), r.randrange(16) << 28))
++        self._alt = False
+         self.inline_fragments = True
+         self.inlined = 0
+         self._build()
+@@ -112,7 +117,7 @@
+         except UcError:
+             return False
+         if self._cur_seed == 1:
+-            uc.mem_write(page, b"\xff" * PAGE)
++            uc.mem_write(page, struct.pack("<Q", ALT_ONES) * (PAGE // 8) if self._alt else b"\xff" * PAGE)
+         elif self._cur_seed:
+             uc.mem_write(page, random.Random((self._cur_seed << 64) ^ page).randbytes(PAGE))
+         self._dyn_pages.append(page)
+@@ -135,6 +140,9 @@
+         sd, regs, stack, nzcv = seed
+         uc = self.uc
+         self._cur_seed = sd
++        if self._alt and sd == 1:
++            regs = [ALT_ONES] * len(regs)
++            stack = struct.pack("<Q", ALT_ONES) * (len(stack) // 8)
+         for r, v in zip(REGS, regs):
+             uc.reg_write(r, v)
+         uc.reg_write(UC_ARM64_REG_SP, STACK_SP)
+@@ -161,7 +169,7 @@
+ 
+     def _clobber(self, regs, seed_idx, salt):
+         if self.seeds[seed_idx][0] in (0, 1):
+-            v = 0 if self.seeds[seed_idx][0] == 0 else 0x7FFFFFFFFFFF
++            v = 0 if self.seeds[seed_idx][0] == 0 else (ALT_ONES if self._alt else 0x7FFFFFFFFFFF)
+             for n in regs:
+                 self.uc.reg_write(reg_id(n), v)
+             return
+@@ -184,6 +192,22 @@
+         return out
+ 
+     def run_path(self, path, stop, seed_idx, force=None, init=None, record=None):
++        """See _run_path_once.  If the all-ones seed faults (unmappable 0xff.. pointer), it is
++        re-run once with the ALT_ONES fill instead of discarding the whole site."""
++        ok = self._run_path_once(path, stop, seed_idx, force, init, record)
++        if ok or self.seeds[seed_idx][0] != 1:
++            return ok
++        self.finish()
++        if record is not None:
++            for k in record:
++                record[k].clear()
++        self._alt = True
++        try:
++            return self._run_path_once(path, stop, seed_idx, force, init, record)
++        finally:
++            self._alt = False
++
++    def _run_path_once(self, path, stop, seed_idx, force=None, init=None, record=None):
+         """Execute `path` (forward pcs) and stop before `stop`.
+ 
+         force: optional dict pc -> callable(uc) applied right before pc runs.
+diff -ru a/mvgdeob/resolve.py b/mvgdeob/resolve.py
+--- a/mvgdeob/resolve.py	2026-12-14 15:27:50
++++ b/mvgdeob/resolve.py	2026-12-14 15:27:50
+@@ -37,6 +37,7 @@
+         ents |= {a for a in macho.symbols if cfg.start <= a < cfg.end}
+         self.fn_entries = sorted(ents)
+         self._inv = {}
++        self._pconst = {}
+ 
+     # --------------------------------------------------------------- decoding
+     def insn(self, pc):
+@@ -233,6 +234,11 @@
+         if j:
+             rec.update(j)
+             return rec
++        lad = self._resolve_ladder(pc, reg, path)
++        if lad:
++            rec.update(lad)
++            rec["wdata_stored"] = self._stored(lad["wdata"])
++            return rec
+         rec["kind"] = "dynamic"
+         return rec
+ 
+@@ -273,6 +279,28 @@
+             A.ARM64_INS_CMP, A.ARM64_INS_CMN, A.ARM64_INS_TST, A.ARM64_INS_CCMP, A.ARM64_INS_CCMN,
+             A.ARM64_INS_FCMP, A.ARM64_INS_FCCMP, A.ARM64_INS_MSR)
+ 
++    def _pred_const(self, head, reg, limit=64):
++        """Value of `reg` on entry to block `head`, agreed by every predecessor slice that
++        defines it; predecessor slices that never write it are transparent (a dispatcher's
++        table base / anchor is set once before the loop and only read inside it).
++        At least one defining predecessor is required."""
++        key = (head, reg)
++        if key in self._pconst:
++            return self._pconst[key]
++        self._pconst[key] = None
++        vals = set()
++        for p in self.cfg.predecessors(head) or []:
++            sl = self.cfg.backward_path(p, limit=limit) + [p]
++            if not any(reg in self._defs(a) and not self._is_restore(a) for a in sl):
++                continue
++            v, _ = self.emu.eval_reg(sl, head, reg)
++            if v is None:
++                return None
++            vals.add(v)
++        if len(vals) == 1:
++            self._pconst[key] = vals.pop()
++        return self._pconst[key]
++
+     def _resolve_jtbl(self, pc, reg, path):
+         tb = self.trailing_block(path)
+         load = None
+@@ -307,16 +335,152 @@
+         for p in path[lo:tb]:
+             if self.cfg.kind_at(p) == K_BCOND and (self.cfg.word(p) & 0xF) == 2:
+                 n = bound
+-        targets = []
+         sub = path[max(0, tb - 4):]
+-        for i in range(n):
+-            force = {path[lidx]: (lambda u, i=i: u.reg_write(reg_id(ireg), i))}
+-            v, info = self.emu.eval_reg(sub, pc, reg, force, nseeds=2)
+-            if v is None or not self.m.in_text(v):
++        init = None
++        for attempt in (0, 1):
++            targets = []
++            for i in range(n):
++                force = {path[lidx]: (lambda u, i=i: u.reg_write(reg_id(ireg), i))}
++                v, info = self.emu.eval_reg(sub, pc, reg, force, nseeds=2, init=init)
++                if v is None or not self.m.in_text(v):
++                    targets = None
++                    break
++                targets.append(v)
++            if targets is not None:
++                rec = {"kind": "jtbl", "index_reg": ireg, "load": path[lidx], "targets": targets}
++                if init:
++                    rec["init"] = {f"x{k}": v for k, v in init.items()}
++                return rec
++            if attempt or not path:
+                 return None
+-            targets.append(v)
+-        return {"kind": "jtbl", "index_reg": ireg, "load": path[lidx], "targets": targets}
++            # second attempt: the dispatcher block is a join, so the unique-predecessor slice
++            # stops at it and the table base / anchor registers are undefined.  Recover them
++            # from the predecessors (see _pred_const).
++            need, written = set(), set()
++            for p in sub:
++                ins = self.insn(p)
++                if ins is None:
++                    return None
++                try:
++                    rd, wr = ins.regs_access()
++                except Exception:
++                    return None
++                need |= {self._xreg(x) for x in rd} - written - {None}
++                written |= {self._xreg(x) for x in wr} - {None}
++            need.discard(ireg)
++            init = {}
++            for x in need:
++                v = self._pred_const(path[0], x)
++                if v is not None:
++                    init[x] = v
++            if not init:
++                return None
++        return None
+ 
++    # ------------------------------------------------------------ csel ladders
++    def _ladder(self, pc):
++        """`cmp wS,#k ; csel xA',xT,xA,eq` groups (cell addresses in xT, running result in xA)
++        ending in `ldr xR,[xD] ; br xR`: (region_start, sreg, [(k, csel_pc)], dreg, acc) or None;
++        acc = the else-operand of the first group's csel, i.e. the register holding the default
++        cell when no case matches (the last csel may write a different register, xD)."""
++        reg = self.cfg.word(pc) >> 5 & 31
++        ld = self.insn(pc - 4)
++        if ld is None or ld.id != A.ARM64_INS_LDR or self._xreg(ld.operands[0].reg) != reg:
++            return None
++        mem = ld.operands[1]
++        if mem.type != A.ARM64_OP_MEM or mem.mem.disp or mem.mem.index:
++            return None
++        dreg = self._xreg(mem.mem.base)
++        groups, sreg, p, start = [], None, pc - 8, None
++        while True:
++            cs, cm = self.insn(p), self.insn(p - 4)
++            if cs is None or cm is None or cs.id != A.ARM64_INS_CSEL or cm.id != A.ARM64_INS_CMP:
++                break
++            if cm.operands[1].type != A.ARM64_OP_IMM or (self.cfg.word(p) >> 12) & 0xF != 0:
++                break
++            s_ = self._xreg(cm.operands[0].reg)
++            if sreg is None:
++                sreg = s_
++            if s_ != sreg:
++                break
++            groups.append((cm.operands[1].imm, p))
++            acc = self._xreg(cs.operands[2].reg)
++            # absorb only the computation of this group's cell address (writes xT only)
++            xt = self._xreg(cs.operands[1].reg)
++            q = p - 8
++            while (self.insn(q) is not None and self.cfg.kind_at(q) == K_NONE
++                   and self.insn(q).id in (A.ARM64_INS_ADRP, A.ARM64_INS_ADD, A.ARM64_INS_ADR)
++                   and self._defs(q) == {xt}):
++                q -= 4
++            start, p = q + 4, q
++        if len(groups) < 2:
++            return None
++        if acc is None or acc == sreg:
++            return None
++        return start, sreg, groups[::-1], dreg, acc
++
++    def _resolve_ladder(self, pc, reg, path):
++        lad = self._ladder(pc)
++        if lad is None:
++            return None
++        start, sreg, groups, dreg, acc = lad
++        if start not in path:
++            return None
++        i0 = path.index(start)
++        sub = path[max(0, i0 - 64):]
++        cases, wdata, default = {}, set(), None
++        for k, cs in groups + [(max(g[0] for g in groups) + 1, None)]:
++            force = {start: (lambda u, k=k: u.reg_write(reg_id(sreg), k))}
++            v, info = self.emu.eval_reg(sub, pc, reg, force)
++            wdata |= set(info.get("wdata", []))
++            if cs is None:
++                default = v if v is not None and self.m.in_text(v) else None
++            elif v is None or not self.m.in_text(v):
++                return None
++            else:
++                cases[k] = v
++        # an unparsed csel on xD just before the region makes the "default" seed-dependent
++        partial = any(self.insn(a) is not None and self.insn(a).id == A.ARM64_INS_CSEL
++                      and self._xreg(self.insn(a).operands[0].reg) == dreg
++                      for a in path[max(0, i0 - 12):i0])
++        partial = partial or any(self.insn(a) is not None and self.insn(a).id == A.ARM64_INS_CSEL
++                                 and self._xreg(self.insn(a).operands[0].reg) == acc
++                                 for a in path[max(0, i0 - 12):i0])
++        return {"kind": "ladder", "sreg": sreg, "dreg": dreg, "acc": acc, "region": start, "cases": cases,
++                "default": None if partial else default, "wdata": sorted(wdata)}
++
++    def ladder_patches(self, rec, live_in):
++        """In-place rewrite of a resolved csel ladder:
++             cmp wS,#k0 ; b.eq T0 ; ... ; b T_default   (or `ldr xR,[xAcc] ; br xR` when the default
++           is not constant), padded with nop.  Only if every scratch register the original region
++           writes (cell registers, xR) is dead at every target.  live_in(reg, target) -> bool."""
++        if rec.get("wdata_stored"):
++            return []
++        start, pc = rec["region"], rec["pc"]
++        scratch = set()
++        for a in range(start, pc + 4, 4):
++            scratch |= self._defs(a)
++        scratch.discard(rec["sreg"])
++        targets = set(rec["cases"].values()) | ({rec["default"]} if rec["default"] else set())
++        if any(live_in(x, t) for x in scratch for t in targets):
++            return []
++        words = []
++        for k, t in sorted(rec["cases"].items()):
++            if not 0 <= k < 4096:
++                return []
++            words.append(0x7100001F | (k << 10) | (rec["sreg"] << 5))          # cmp wS, #k
++            words.append(enc_bcond(start + 4 * len(words), t, 0))              # b.eq T
++        if rec["default"]:
++            words.append(enc_b(start + 4 * len(words), rec["default"]))
++        else:
++            words.append(0xF9400000 | (rec["acc"] << 5) | rec["reg"])          # ldr xR, [xAcc]
++            words.append(0xD61F0000 | (rec["reg"] << 5))                        # br xR
++        if None in words or start + 4 * len(words) > pc + 4:
++            return []
++        out = [(start + 4 * i, self.cfg.word(start + 4 * i), w, "ladder") for i, w in enumerate(words)]
++        out += [(b, self.cfg.word(b), 0xD503201F, "ladder nop") for b in range(start + 4 * len(words), pc + 4, 4)]
++        return out
++
+     # ------------------------------------------------------------------ svc
+     def resolve_svc(self, pc):
+         path = self.cfg.backward_path(pc)
+@@ -325,6 +489,10 @@
+         if v is None:
+             k = self.arg_source(pc, 16)
+             if k is None:
++                multi = self._svc_per_pred(pc)
++                if multi:
++                    rec.update(kind="svc_multi", preds=multi)
++                    return rec
+                 rec["kind"] = "dynamic"
+                 return rec
+             rec.update(kind="wrapper", arg=k, func=self.function_of(pc)[0], calls=[])
+@@ -352,6 +520,23 @@
+         if args:
+             rec["args"] = args
+         return rec
++
++    def _svc_per_pred(self, pc):
++        """svc whose block is a join (x16 set differently on each incoming edge, e.g.
++        `mov x16,x23 ; b L` / `mov x16,#1 ; L: svc`): resolve x16 per predecessor."""
++        preds = self.cfg.predecessors(pc) or []
++        if len(preds) < 2:
++            return None
++        out = []
++        for p in preds:
++            path = self.cfg.backward_path(p) + [p]
++            v, info, used = self._eval(path, pc, 16)
++            if v is None:
++                return None
++            n = v - (1 << 64) if v >> 63 else v
++            out.append({"pred": p, "number": n, "name": syscall_name(n),
++                        "wdata_stored": self._stored(info["wdata"])})
++        return out
+ 
+     # ------------------------------------------------------------ svc gateways
+     def gateway(self, pc, limit=12):
+diff -ru a/mvgdeob/stackcff.py b/mvgdeob/stackcff.py
+--- a/mvgdeob/stackcff.py	2026-12-14 15:27:50
++++ b/mvgdeob/stackcff.py	2026-12-14 15:27:50
+@@ -827,6 +827,8 @@
+                 self.br_succ[r["pc"]] = [r["target_true"], r["target_false"]]
+             elif r["kind"] == "jtbl":
+                 self.br_succ[r["pc"]] = list(r["targets"])
++            elif r["kind"] == "ladder":
++                self.br_succ[r["pc"]] = list(r["cases"].values()) + ([r["default"]] if r["default"] else [])
+         for r in jtbl_records:
+             self.br_succ.setdefault(r["pc"], list(r["targets"]))
+         self.br_into = {}

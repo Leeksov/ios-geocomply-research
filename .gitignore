@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.i64
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+*.deob

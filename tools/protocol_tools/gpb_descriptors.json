@@ -1,0 +1,4457 @@
+{
+ "RiskSentryInnerRequest_InteractionData_TouchEvent": {
+  "cls": "RiskSentryInnerRequest_InteractionData_TouchEvent",
+  "name": "TouchEvent",
+  "parent": [
+   "RiskSentryInnerRequest_InteractionData"
+  ],
+  "fields": [
+   {
+    "name": "toolType",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 32,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "radiusX",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 112,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "radiusY",
+    "number": 3,
+    "hasIndex": 2,
+    "offset": 120,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "radiusTolerance",
+    "number": 4,
+    "hasIndex": 3,
+    "offset": 128,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "receivedTimestamp",
+    "number": 5,
+    "hasIndex": 4,
+    "offset": 136,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "eventAge",
+    "number": 6,
+    "hasIndex": 5,
+    "offset": 144,
+    "flags": 32,
+    "type": "int64",
+    "cls": null
+   },
+   {
+    "name": "gestureRecognizersCount",
+    "number": 7,
+    "hasIndex": 6,
+    "offset": 8,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "uiClass",
+    "number": 8,
+    "hasIndex": 7,
+    "offset": 40,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "altitudeAngle",
+    "number": 9,
+    "hasIndex": 8,
+    "offset": 152,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "tapCount",
+    "number": 10,
+    "hasIndex": 9,
+    "offset": 12,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "ts",
+    "number": 11,
+    "hasIndex": 10,
+    "offset": 160,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "dt",
+    "number": 12,
+    "hasIndex": 11,
+    "offset": 168,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "x",
+    "number": 13,
+    "hasIndex": 12,
+    "offset": 176,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "y",
+    "number": 14,
+    "hasIndex": 13,
+    "offset": 184,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "dx",
+    "number": 15,
+    "hasIndex": 14,
+    "offset": 192,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "dy",
+    "number": 16,
+    "hasIndex": 15,
+    "offset": 200,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "speed",
+    "number": 17,
+    "hasIndex": 16,
+    "offset": 208,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "touches",
+    "number": 18,
+    "hasIndex": 17,
+    "offset": 16,
+    "flags": 32,
+    "type": "uint32",
+    "cls": null
+   },
+   {
+    "name": "deviceId",
+    "number": 19,
+    "hasIndex": 18,
+    "offset": 20,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "inputDevice",
+    "number": 20,
+    "hasIndex": 19,
+    "offset": 48,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "deviceDescriptor",
+    "number": 21,
+    "hasIndex": 20,
+    "offset": 56,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "productId",
+    "number": 22,
+    "hasIndex": 21,
+    "offset": 64,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "vendorId",
+    "number": 23,
+    "hasIndex": 22,
+    "offset": 72,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "deviceName",
+    "number": 24,
+    "hasIndex": 23,
+    "offset": 80,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "inputSources",
+    "number": 25,
+    "hasIndex": 24,
+    "offset": 24,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "motionEventFlags",
+    "number": 26,
+    "hasIndex": 25,
+    "offset": 88,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "isWindowObscured",
+    "number": 27,
+    "hasIndex": 26,
+    "offset": 96,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "isSuspicious",
+    "number": 28,
+    "hasIndex": 27,
+    "offset": 104,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "hasTouchscreen",
+    "number": 29,
+    "hasIndex": 28,
+    "offset": 29,
+    "flags": 32,
+    "type": "bool",
+    "cls": null
+   },
+   {
+    "name": "hasMouse",
+    "number": 30,
+    "hasIndex": 30,
+    "offset": 31,
+    "flags": 32,
+    "type": "bool",
+    "cls": null
+   },
+   {
+    "name": "hasKeyboard",
+    "number": 31,
+    "hasIndex": 32,
+    "offset": 33,
+    "flags": 32,
+    "type": "bool",
+    "cls": null
+   }
+  ],
+  "storage": 216,
+  "other_strings": [
+   "TouchEvent",
+   "toolType"
+  ]
+ },
+ "RiskSentryInnerRequest_HttpMetrics_Data": {
+  "cls": "RiskSentryInnerRequest_HttpMetrics_Data",
+  "name": "Data",
+  "parent": [
+   "RiskSentryInnerRequest_HttpMetrics"
+  ],
+  "fields": [
+   {
+    "name": "metrics",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 72,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_CommonFields"
+   },
+   {
+    "name": "URL",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 80,
+    "flags": 96,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "HTTPVersion",
+    "number": 3,
+    "hasIndex": 2,
+    "offset": 88,
+    "flags": 96,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "tlsVersion",
+    "number": 4,
+    "hasIndex": 3,
+    "offset": 96,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "dnsDuration",
+    "number": 5,
+    "hasIndex": 4,
+    "offset": 8,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "connectDuration",
+    "number": 6,
+    "hasIndex": 5,
+    "offset": 12,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "sslDuration",
+    "number": 7,
+    "hasIndex": 6,
+    "offset": 16,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "responseCode",
+    "number": 8,
+    "hasIndex": 7,
+    "offset": 20,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "tcpDuration",
+    "number": 9,
+    "hasIndex": 8,
+    "offset": 24,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "resourceFetchType",
+    "number": 10,
+    "hasIndex": 9,
+    "offset": 28,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "bodyStart",
+    "number": 11,
+    "hasIndex": 10,
+    "offset": 32,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "isExpensiveInterface",
+    "number": 12,
+    "hasIndex": 11,
+    "offset": 12,
+    "flags": 32,
+    "type": "bool",
+    "cls": null
+   },
+   {
+    "name": "remotePort",
+    "number": 13,
+    "hasIndex": 13,
+    "offset": 36,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "remoteAddress",
+    "number": 14,
+    "hasIndex": 14,
+    "offset": 104,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "proxyServiceId",
+    "number": 15,
+    "hasIndex": 15,
+    "offset": 112,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "type",
+    "number": 16,
+    "hasIndex": 16,
+    "offset": 40,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "result",
+    "number": 17,
+    "hasIndex": 17,
+    "offset": 44,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "proxyCode",
+    "number": 18,
+    "hasIndex": 18,
+    "offset": 48,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "isProxy_p",
+    "number": 19,
+    "hasIndex": 19,
+    "offset": 20,
+    "flags": 32,
+    "type": "bool",
+    "cls": null
+   },
+   {
+    "name": "isCellular",
+    "number": 20,
+    "hasIndex": 21,
+    "offset": 22,
+    "flags": 32,
+    "type": "bool",
+    "cls": null
+   },
+   {
+    "name": "authenticated",
+    "number": 21,
+    "hasIndex": 23,
+    "offset": 24,
+    "flags": 32,
+    "type": "bool",
+    "cls": null
+   },
+   {
+    "name": "requestDuration",
+    "number": 22,
+    "hasIndex": 25,
+    "offset": 128,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "responseDuration",
+    "number": 23,
+    "hasIndex": 26,
+    "offset": 136,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "requestToResponseDuration",
+    "number": 24,
+    "hasIndex": 27,
+    "offset": 52,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "redirectCount",
+    "number": 25,
+    "hasIndex": 28,
+    "offset": 56,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "localAddress",
+    "number": 26,
+    "hasIndex": 29,
+    "offset": 120,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "localPort",
+    "number": 27,
+    "hasIndex": 30,
+    "offset": 60,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "proxySelectDuration",
+    "number": 29,
+    "hasIndex": 31,
+    "offset": 64,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "reusedConnection",
+    "number": 30,
+    "hasIndex": 32,
+    "offset": 33,
+    "flags": 32,
+    "type": "bool",
+    "cls": null
+   }
+  ],
+  "storage": 144,
+  "other_strings": [
+   "Data",
+   "metrics"
+  ]
+ },
+ "GPBTimestamp": {
+  "cls": "GPBTimestamp",
+  "name": "Timestamp",
+  "parent": [],
+  "fields": [
+   {
+    "name": "seconds",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 32,
+    "type": "int64",
+    "cls": null
+   },
+   {
+    "name": "nanos",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 4,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   }
+  ],
+  "storage": 16,
+  "other_strings": [
+   "Timestamp",
+   "google.protobuf",
+   "seconds"
+  ]
+ },
+ "RiskSentryInnerRequest_GeneralInfo": {
+  "cls": "RiskSentryInnerRequest_GeneralInfo",
+  "name": "GeneralInfo",
+  "parent": [
+   "RiskSentryInnerRequest"
+  ],
+  "fields": [
+   {
+    "name": "osInfo",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_OsInfo"
+   },
+   {
+    "name": "deviceInfo",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 16,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_DeviceInfo"
+   },
+   {
+    "name": "appInfo",
+    "number": 3,
+    "hasIndex": 2,
+    "offset": 24,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_AppInfo"
+   },
+   {
+    "name": "sdkInfo",
+    "number": 4,
+    "hasIndex": 3,
+    "offset": 32,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_SdkInfo"
+   },
+   {
+    "name": "timestamp",
+    "number": 5,
+    "hasIndex": 4,
+    "offset": 40,
+    "flags": 32,
+    "type": "int64",
+    "cls": null
+   }
+  ],
+  "storage": null,
+  "other_strings": [
+   "GeneralInfo",
+   "osInfo"
+  ]
+ },
+ "RiskSentryInnerRequest_StunMetrics_Data": {
+  "cls": "RiskSentryInnerRequest_StunMetrics_Data",
+  "name": "Data",
+  "parent": [
+   "RiskSentryInnerRequest_StunMetrics"
+  ],
+  "fields": [
+   {
+    "name": "stunIp",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "stunIpType",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 16,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "networkType",
+    "number": 3,
+    "hasIndex": 2,
+    "offset": 24,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "URL",
+    "number": 4,
+    "hasIndex": 3,
+    "offset": 32,
+    "flags": 96,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "hostIp",
+    "number": 5,
+    "hasIndex": 4,
+    "offset": 40,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "interface",
+    "number": 6,
+    "hasIndex": 5,
+    "offset": 48,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "noDnsDuration",
+    "number": 7,
+    "hasIndex": 6,
+    "offset": 4,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "metrics",
+    "number": 8,
+    "hasIndex": 7,
+    "offset": 56,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_CommonFields"
+   }
+  ],
+  "storage": null,
+  "other_strings": [
+   "Data",
+   "stunIp"
+  ]
+ },
+ "GPBBoolValue": {
+  "cls": "GPBBoolValue",
+  "name": "BoolValue",
+  "parent": [],
+  "fields": [
+   {
+    "name": "value",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 1,
+    "flags": 32,
+    "type": "bool",
+    "cls": null
+   }
+  ],
+  "storage": 4,
+  "other_strings": [
+   "BoolValue",
+   "google.protobuf",
+   "value"
+  ]
+ },
+ "GPBUInt64Value": {
+  "cls": "GPBUInt64Value",
+  "name": "UInt64Value",
+  "parent": [],
+  "fields": [
+   {
+    "name": "value",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 32,
+    "type": "uint64",
+    "cls": null
+   }
+  ],
+  "storage": 16,
+  "other_strings": [
+   "UInt64Value",
+   "google.protobuf",
+   "value"
+  ]
+ },
+ "RiskSentryInnerRequest_LearnedWords": {
+  "cls": "RiskSentryInnerRequest_LearnedWords",
+  "name": "LearnedWords",
+  "parent": [
+   "RiskSentryInnerRequest"
+  ],
+  "fields": [
+   {
+    "name": "learned",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 1,
+    "flags": 32,
+    "type": "bool",
+    "cls": null
+   },
+   {
+    "name": "timestamp",
+    "number": 2,
+    "hasIndex": 2,
+    "offset": 24,
+    "flags": 32,
+    "type": "int64",
+    "cls": null
+   },
+   {
+    "name": "duration",
+    "number": 3,
+    "hasIndex": 3,
+    "offset": 4,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "hashValue",
+    "number": 4,
+    "hasIndex": 4,
+    "offset": 8,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "cache",
+    "number": 5,
+    "hasIndex": 5,
+    "offset": 6,
+    "flags": 32,
+    "type": "bool",
+    "cls": null
+   },
+   {
+    "name": "words",
+    "number": 6,
+    "hasIndex": 7,
+    "offset": 16,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   }
+  ],
+  "storage": null,
+  "other_strings": [
+   "LearnedWords",
+   "learned"
+  ]
+ },
+ "RiskSentryInnerRequest_EncryptionInfo": {
+  "cls": "RiskSentryInnerRequest_EncryptionInfo",
+  "name": "EncryptionInfo",
+  "parent": [
+   "RiskSentryInnerRequest"
+  ],
+  "fields": [
+   {
+    "name": "error",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "isEncrypted",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 2,
+    "flags": 32,
+    "type": "bool",
+    "cls": null
+   }
+  ],
+  "storage": 16,
+  "other_strings": [
+   "EncryptionInfo",
+   "error"
+  ]
+ },
+ "RiskSentryInnerRequest_FileSystemInfo_FileEntry": {
+  "cls": "RiskSentryInnerRequest_FileSystemInfo_FileEntry",
+  "name": "FileEntry",
+  "parent": [
+   "RiskSentryInnerRequest_FileSystemInfo"
+  ],
+  "fields": [
+   {
+    "name": "name",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "createdAt",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 16,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "modifiedAt",
+    "number": 3,
+    "hasIndex": 2,
+    "offset": 24,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "size",
+    "number": 4,
+    "hasIndex": 3,
+    "offset": 40,
+    "flags": 32,
+    "type": "int64",
+    "cls": null
+   },
+   {
+    "name": "type",
+    "number": 5,
+    "hasIndex": 4,
+    "offset": 32,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "systemNumber",
+    "number": 6,
+    "hasIndex": 5,
+    "offset": 48,
+    "flags": 32,
+    "type": "int64",
+    "cls": null
+   },
+   {
+    "name": "fileNumber",
+    "number": 7,
+    "hasIndex": 6,
+    "offset": 56,
+    "flags": 32,
+    "type": "int64",
+    "cls": null
+   },
+   {
+    "name": "hidden",
+    "number": 8,
+    "hasIndex": 7,
+    "offset": 8,
+    "flags": 32,
+    "type": "bool",
+    "cls": null
+   }
+  ],
+  "storage": null,
+  "other_strings": [
+   "FileEntry",
+   "name"
+  ]
+ },
+ "RiskSentryInnerRequest_ConnectedWifiData": {
+  "cls": "RiskSentryInnerRequest_ConnectedWifiData",
+  "name": "ConnectedWifiData",
+  "parent": [
+   "RiskSentryInnerRequest"
+  ],
+  "fields": [
+   {
+    "name": "metrics",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 40,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_CommonFields"
+   },
+   {
+    "name": "bssid",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 48,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "ssid",
+    "number": 3,
+    "hasIndex": 2,
+    "offset": 56,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "standard",
+    "number": 4,
+    "hasIndex": 3,
+    "offset": 64,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "securityType",
+    "number": 5,
+    "hasIndex": 4,
+    "offset": 72,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "isMetered",
+    "number": 6,
+    "hasIndex": 5,
+    "offset": 6,
+    "flags": 32,
+    "type": "bool",
+    "cls": null
+   },
+   {
+    "name": "passpointFqdn",
+    "number": 7,
+    "hasIndex": 7,
+    "offset": 80,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "apMloLinkId",
+    "number": 8,
+    "hasIndex": 8,
+    "offset": 4,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "apMldMacAddress",
+    "number": 9,
+    "hasIndex": 9,
+    "offset": 88,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "linkSpeed",
+    "number": 10,
+    "hasIndex": 10,
+    "offset": 8,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "txLinkSpeed",
+    "number": 11,
+    "hasIndex": 11,
+    "offset": 12,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "rxLinkSpeed",
+    "number": 12,
+    "hasIndex": 12,
+    "offset": 16,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "country",
+    "number": 13,
+    "hasIndex": 13,
+    "offset": 96,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "stationCount",
+    "number": 14,
+    "hasIndex": 14,
+    "offset": 20,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "channelUtilization",
+    "number": 15,
+    "hasIndex": 15,
+    "offset": 24,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "availableAdmissionCapacity",
+    "number": 16,
+    "hasIndex": 16,
+    "offset": 28,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "maxNumberSpatialStreams",
+    "number": 17,
+    "hasIndex": 17,
+    "offset": 32,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "vendorOui",
+    "number": 18,
+    "hasIndex": 18,
+    "offset": 104,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   }
+  ],
+  "storage": null,
+  "other_strings": [
+   "ConnectedWifiData",
+   "metrics"
+  ]
+ },
+ "GPBStringValue": {
+  "cls": "GPBStringValue",
+  "name": "StringValue",
+  "parent": [],
+  "fields": [
+   {
+    "name": "value",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   }
+  ],
+  "storage": 16,
+  "other_strings": [
+   "StringValue",
+   "google.protobuf",
+   "value"
+  ]
+ },
+ "RiskSentryInnerRequest_AppInfo": {
+  "cls": "RiskSentryInnerRequest_AppInfo",
+  "name": "AppInfo",
+  "parent": [
+   "RiskSentryInnerRequest"
+  ],
+  "fields": [
+   {
+    "name": "applicationId",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "versionCode",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 16,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "versionName",
+    "number": 3,
+    "hasIndex": 2,
+    "offset": 24,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "build",
+    "number": 4,
+    "hasIndex": 3,
+    "offset": 32,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "isExtension",
+    "number": 5,
+    "hasIndex": 4,
+    "offset": 5,
+    "flags": 32,
+    "type": "bool",
+    "cls": null
+   },
+   {
+    "name": "userAgent",
+    "number": 6,
+    "hasIndex": 6,
+    "offset": 40,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "webBrowser",
+    "number": 7,
+    "hasIndex": 7,
+    "offset": 48,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "permissions",
+    "number": 8,
+    "hasIndex": 8,
+    "offset": 56,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_AppInfo_Permissions"
+   }
+  ],
+  "storage": null,
+  "other_strings": [
+   "AppInfo",
+   "applicationId"
+  ]
+ },
+ "GPBFieldMask": {
+  "cls": "GPBFieldMask",
+  "name": "FieldMask",
+  "parent": [],
+  "fields": [
+   {
+    "name": "pathsArray",
+    "number": 1,
+    "hasIndex": 2147483647,
+    "offset": 8,
+    "flags": 2,
+    "type": "string",
+    "cls": null
+   }
+  ],
+  "storage": 16,
+  "other_strings": [
+   "FieldMask",
+   "google.protobuf",
+   "pathsArray"
+  ]
+ },
+ "RiskSentryInnerRequest_RsMetricData": {
+  "cls": "RiskSentryInnerRequest_RsMetricData",
+  "name": "RsMetricData",
+  "parent": [
+   "RiskSentryInnerRequest"
+  ],
+  "fields": [
+   {
+    "name": "licenseMetrics",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_CommonFields"
+   },
+   {
+    "name": "configMetrics",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 16,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_CommonFields"
+   },
+   {
+    "name": "submissionMetrics",
+    "number": 3,
+    "hasIndex": 2,
+    "offset": 24,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_CommonFields"
+   },
+   {
+    "name": "submissionSeq",
+    "number": 4,
+    "hasIndex": 3,
+    "offset": 56,
+    "flags": 32,
+    "type": "int64",
+    "cls": null
+   },
+   {
+    "name": "configFetchSeq",
+    "number": 5,
+    "hasIndex": 4,
+    "offset": 64,
+    "flags": 32,
+    "type": "int64",
+    "cls": null
+   },
+   {
+    "name": "licenseFetchSeq",
+    "number": 6,
+    "hasIndex": 5,
+    "offset": 72,
+    "flags": 32,
+    "type": "int64",
+    "cls": null
+   },
+   {
+    "name": "licenseHttpmetrics",
+    "number": 7,
+    "hasIndex": 6,
+    "offset": 32,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_HttpMetrics"
+   },
+   {
+    "name": "configHttpmetrics",
+    "number": 8,
+    "hasIndex": 7,
+    "offset": 40,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_HttpMetrics"
+   },
+   {
+    "name": "submissionHttpmetrics",
+    "number": 9,
+    "hasIndex": 8,
+    "offset": 48,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_HttpMetrics"
+   }
+  ],
+  "storage": null,
+  "other_strings": [
+   "RsMetricData",
+   "licenseMetrics"
+  ]
+ },
+ "GPBMethod": {
+  "cls": "GPBMethod",
+  "name": null,
+  "parent": [],
+  "fields": [
+   {
+    "name": "name",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "requestTypeURL",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 16,
+    "flags": 96,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "requestStreaming",
+    "number": 3,
+    "hasIndex": 2,
+    "offset": 3,
+    "flags": 32,
+    "type": "bool",
+    "cls": null
+   },
+   {
+    "name": "responseTypeURL",
+    "number": 4,
+    "hasIndex": 4,
+    "offset": 24,
+    "flags": 96,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "responseStreaming",
+    "number": 5,
+    "hasIndex": 5,
+    "offset": 6,
+    "flags": 32,
+    "type": "bool",
+    "cls": null
+   },
+   {
+    "name": "optionsArray",
+    "number": 6,
+    "hasIndex": 2147483647,
+    "offset": 32,
+    "flags": 2,
+    "type": "message",
+    "cls": "GPBOption"
+   },
+   {
+    "name": "syntax",
+    "number": 7,
+    "hasIndex": 7,
+    "offset": 4,
+    "flags": 32,
+    "type": "enum",
+    "cls": "sub_478C84"
+   },
+   {
+    "name": "edition",
+    "number": 8,
+    "hasIndex": 8,
+    "offset": 40,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   }
+  ],
+  "storage": null,
+  "other_strings": [
+   "google.protobuf",
+   "name"
+  ]
+ },
+ "GPBUInt32Value": {
+  "cls": "GPBUInt32Value",
+  "name": "UInt32Value",
+  "parent": [],
+  "fields": [
+   {
+    "name": "value",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 4,
+    "flags": 32,
+    "type": "uint32",
+    "cls": null
+   }
+  ],
+  "storage": 8,
+  "other_strings": [
+   "UInt32Value",
+   "google.protobuf",
+   "value"
+  ]
+ },
+ "RiskSentryInnerRequest_StunMetrics": {
+  "cls": "RiskSentryInnerRequest_StunMetrics",
+  "name": "StunMetrics",
+  "parent": [
+   "RiskSentryInnerRequest"
+  ],
+  "fields": [
+   {
+    "name": "stunDataArray",
+    "number": 1,
+    "hasIndex": 2147483647,
+    "offset": 8,
+    "flags": 2,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_StunMetrics_Data"
+   },
+   {
+    "name": "timestamp",
+    "number": 2,
+    "hasIndex": 0,
+    "offset": 16,
+    "flags": 32,
+    "type": "int64",
+    "cls": null
+   }
+  ],
+  "storage": 24,
+  "other_strings": [
+   "StunMetrics",
+   "stunDataArray"
+  ]
+ },
+ "GPBInt32Value": {
+  "cls": "GPBInt32Value",
+  "name": "Int32Value",
+  "parent": [],
+  "fields": [
+   {
+    "name": "value",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 4,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   }
+  ],
+  "storage": 8,
+  "other_strings": [
+   "Int32Value",
+   "google.protobuf",
+   "value"
+  ]
+ },
+ "RiskSentryInnerRequest_WebSocketMetrics": {
+  "cls": "RiskSentryInnerRequest_WebSocketMetrics",
+  "name": "WebSocketMetrics",
+  "parent": [
+   "RiskSentryInnerRequest"
+  ],
+  "fields": [
+   {
+    "name": "webSocketDataArray",
+    "number": 1,
+    "hasIndex": 2147483647,
+    "offset": 8,
+    "flags": 2,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_WebSocketMetrics_Data"
+   },
+   {
+    "name": "timestamp",
+    "number": 2,
+    "hasIndex": 0,
+    "offset": 16,
+    "flags": 32,
+    "type": "int64",
+    "cls": null
+   }
+  ],
+  "storage": 24,
+  "other_strings": [
+   "WebSocketMetrics",
+   "webSocketDataArray"
+  ]
+ },
+ "GPBEmpty": {
+  "cls": "GPBEmpty",
+  "name": "Empty",
+  "parent": [],
+  "fields": [],
+  "storage": 4,
+  "other_strings": [
+   "Empty",
+   "google.protobuf"
+  ]
+ },
+ "GPBListValue": {
+  "cls": "GPBListValue",
+  "name": "ListValue",
+  "parent": [],
+  "fields": [
+   {
+    "name": "valuesArray",
+    "number": 1,
+    "hasIndex": 2147483647,
+    "offset": 8,
+    "flags": 2,
+    "type": "message",
+    "cls": "GPBValue"
+   }
+  ],
+  "storage": 16,
+  "other_strings": [
+   "ListValue",
+   "google.protobuf",
+   "valuesArray"
+  ]
+ },
+ "GPBFloatValue": {
+  "cls": "GPBFloatValue",
+  "name": "FloatValue",
+  "parent": [],
+  "fields": [
+   {
+    "name": "value",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 4,
+    "flags": 32,
+    "type": "float",
+    "cls": null
+   }
+  ],
+  "storage": 8,
+  "other_strings": [
+   "FloatValue",
+   "google.protobuf",
+   "value"
+  ]
+ },
+ "GPBBytesValue": {
+  "cls": "GPBBytesValue",
+  "name": "BytesValue",
+  "parent": [],
+  "fields": [
+   {
+    "name": "value",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 32,
+    "type": "bytes",
+    "cls": null
+   }
+  ],
+  "storage": 16,
+  "other_strings": [
+   "BytesValue",
+   "google.protobuf",
+   "value"
+  ]
+ },
+ "RiskSentryInnerRequest_OsInfo": {
+  "cls": "RiskSentryInnerRequest_OsInfo",
+  "name": "OsInfo",
+  "parent": [
+   "RiskSentryInnerRequest"
+  ],
+  "fields": [
+   {
+    "name": "osName",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 16,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "majorVersion",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 4,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "minorVersion",
+    "number": 3,
+    "hasIndex": 2,
+    "offset": 8,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "patchVersion",
+    "number": 4,
+    "hasIndex": 3,
+    "offset": 24,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "machine",
+    "number": 5,
+    "hasIndex": 4,
+    "offset": 32,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "kernelVersion",
+    "number": 6,
+    "hasIndex": 5,
+    "offset": 40,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "build",
+    "number": 7,
+    "hasIndex": 6,
+    "offset": 48,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "chip",
+    "number": 8,
+    "hasIndex": 7,
+    "offset": 56,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "buildType",
+    "number": 9,
+    "hasIndex": 8,
+    "offset": 64,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "architecture",
+    "number": 10,
+    "hasIndex": 9,
+    "offset": 72,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "buildDate",
+    "number": 11,
+    "hasIndex": 10,
+    "offset": 80,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "displayString",
+    "number": 12,
+    "hasIndex": 11,
+    "offset": 88,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "apiLevel",
+    "number": 13,
+    "hasIndex": 12,
+    "offset": 12,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   }
+  ],
+  "storage": null,
+  "other_strings": [
+   "OsInfo",
+   "osName"
+  ]
+ },
+ "GPBAny": {
+  "cls": "GPBAny",
+  "name": "Any",
+  "parent": [],
+  "fields": [
+   {
+    "name": "typeURL",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 96,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "value",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 16,
+    "flags": 32,
+    "type": "bytes",
+    "cls": null
+   }
+  ],
+  "storage": 24,
+  "other_strings": [
+   "Any",
+   "google.protobuf",
+   "typeURL"
+  ]
+ },
+ "GPBInt64Value": {
+  "cls": "GPBInt64Value",
+  "name": "Int64Value",
+  "parent": [],
+  "fields": [
+   {
+    "name": "value",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 32,
+    "type": "int64",
+    "cls": null
+   }
+  ],
+  "storage": 16,
+  "other_strings": [
+   "Int64Value",
+   "google.protobuf",
+   "value"
+  ]
+ },
+ "RiskSentryInnerRequest_PingMetrics": {
+  "cls": "RiskSentryInnerRequest_PingMetrics",
+  "name": "PingMetrics",
+  "parent": [
+   "RiskSentryInnerRequest"
+  ],
+  "fields": [
+   {
+    "name": "pingDataArray",
+    "number": 1,
+    "hasIndex": 2147483647,
+    "offset": 8,
+    "flags": 2,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_PingMetrics_Data"
+   },
+   {
+    "name": "timestamp",
+    "number": 2,
+    "hasIndex": 0,
+    "offset": 16,
+    "flags": 32,
+    "type": "int64",
+    "cls": null
+   }
+  ],
+  "storage": 24,
+  "other_strings": [
+   "PingMetrics",
+   "pingDataArray"
+  ]
+ },
+ "RiskSentryInnerRequest_ScreenInfo": {
+  "cls": "RiskSentryInnerRequest_ScreenInfo",
+  "name": "ScreenInfo",
+  "parent": [
+   "RiskSentryInnerRequest"
+  ],
+  "fields": [
+   {
+    "name": "screen",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   }
+  ],
+  "storage": 16,
+  "other_strings": [
+   "ScreenInfo",
+   "screen"
+  ]
+ },
+ "RiskSentryInnerRequest_PingMetrics_Data": {
+  "cls": "RiskSentryInnerRequest_PingMetrics_Data",
+  "name": "Data",
+  "parent": [
+   "RiskSentryInnerRequest_PingMetrics"
+  ],
+  "fields": [
+   {
+    "name": "metrics",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 40,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_CommonFields"
+   },
+   {
+    "name": "host",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 48,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "ip",
+    "number": 3,
+    "hasIndex": 2,
+    "offset": 56,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "packetLoss",
+    "number": 4,
+    "hasIndex": 3,
+    "offset": 4,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "packetsReceived",
+    "number": 5,
+    "hasIndex": 4,
+    "offset": 8,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "packetsTransmitted",
+    "number": 6,
+    "hasIndex": 5,
+    "offset": 12,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "rttAvg",
+    "number": 7,
+    "hasIndex": 6,
+    "offset": 16,
+    "flags": 32,
+    "type": "float",
+    "cls": null
+   },
+   {
+    "name": "rttMin",
+    "number": 8,
+    "hasIndex": 7,
+    "offset": 20,
+    "flags": 32,
+    "type": "float",
+    "cls": null
+   },
+   {
+    "name": "rttMax",
+    "number": 9,
+    "hasIndex": 8,
+    "offset": 24,
+    "flags": 32,
+    "type": "float",
+    "cls": null
+   },
+   {
+    "name": "rttMdev",
+    "number": 10,
+    "hasIndex": 9,
+    "offset": 28,
+    "flags": 32,
+    "type": "float",
+    "cls": null
+   },
+   {
+    "name": "totalTime",
+    "number": 11,
+    "hasIndex": 10,
+    "offset": 32,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "packetsArray",
+    "number": 12,
+    "hasIndex": 2147483647,
+    "offset": 64,
+    "flags": 2,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_PingMetrics_Packet"
+   }
+  ],
+  "storage": null,
+  "other_strings": [
+   "Data",
+   "metrics"
+  ]
+ },
+ "GPBType": {
+  "cls": "GPBType",
+  "name": "Type",
+  "parent": [],
+  "fields": [
+   {
+    "name": "name",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "fieldsArray",
+    "number": 2,
+    "hasIndex": 2147483647,
+    "offset": 16,
+    "flags": 2,
+    "type": "message",
+    "cls": "GPBField"
+   },
+   {
+    "name": "oneofsArray",
+    "number": 3,
+    "hasIndex": 2147483647,
+    "offset": 24,
+    "flags": 2,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "optionsArray",
+    "number": 4,
+    "hasIndex": 2147483647,
+    "offset": 32,
+    "flags": 2,
+    "type": "message",
+    "cls": "GPBOption"
+   },
+   {
+    "name": "sourceContext",
+    "number": 5,
+    "hasIndex": 1,
+    "offset": 40,
+    "flags": 0,
+    "type": "message",
+    "cls": "GPBSourceContext"
+   },
+   {
+    "name": "syntax",
+    "number": 6,
+    "hasIndex": 2,
+    "offset": 4,
+    "flags": 32,
+    "type": "enum",
+    "cls": "sub_478C84"
+   },
+   {
+    "name": "edition",
+    "number": 7,
+    "hasIndex": 3,
+    "offset": 48,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   }
+  ],
+  "storage": null,
+  "other_strings": [
+   "Type",
+   "google.protobuf",
+   "name"
+  ]
+ },
+ "RiskSentryInnerRequest_FileSystemInfo": {
+  "cls": "RiskSentryInnerRequest_FileSystemInfo",
+  "name": "FileSystemInfo",
+  "parent": [
+   "RiskSentryInnerRequest"
+  ],
+  "fields": [
+   {
+    "name": "filesArray",
+    "number": 1,
+    "hasIndex": 2147483647,
+    "offset": 8,
+    "flags": 2,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_FileSystemInfo_FileEntry"
+   }
+  ],
+  "storage": 16,
+  "other_strings": [
+   "FileSystemInfo",
+   "filesArray"
+  ]
+ },
+ "RiskSentryInnerRequest": {
+  "cls": "RiskSentryInnerRequest",
+  "name": "RiskSentryInnerRequest",
+  "parent": [],
+  "fields": [
+   {
+    "name": "sessionId",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "reqId",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 16,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "akey",
+    "number": 3,
+    "hasIndex": 2,
+    "offset": 24,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "userId",
+    "number": 4,
+    "hasIndex": 3,
+    "offset": 32,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "configURL",
+    "number": 5,
+    "hasIndex": 4,
+    "offset": 40,
+    "flags": 96,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "configVersion",
+    "number": 6,
+    "hasIndex": 5,
+    "offset": 48,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "timestamp",
+    "number": 7,
+    "hasIndex": 6,
+    "offset": 184,
+    "flags": 32,
+    "type": "int64",
+    "cls": null
+   },
+   {
+    "name": "solution",
+    "number": 8,
+    "hasIndex": 7,
+    "offset": 56,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "operatorId",
+    "number": 9,
+    "hasIndex": 8,
+    "offset": 64,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "generalInfo",
+    "number": 10,
+    "hasIndex": 9,
+    "offset": 72,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_GeneralInfo"
+   },
+   {
+    "name": "latencyData",
+    "number": 11,
+    "hasIndex": 10,
+    "offset": 80,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_LatencyData"
+   },
+   {
+    "name": "ntpData",
+    "number": 12,
+    "hasIndex": 11,
+    "offset": 88,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_NtpData"
+   },
+   {
+    "name": "locationHistory",
+    "number": 13,
+    "hasIndex": 12,
+    "offset": 96,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_LocationHistory"
+   },
+   {
+    "name": "interactionData",
+    "number": 14,
+    "hasIndex": 13,
+    "offset": 104,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_InteractionData"
+   },
+   {
+    "name": "screenInfo",
+    "number": 15,
+    "hasIndex": 14,
+    "offset": 112,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_ScreenInfo"
+   },
+   {
+    "name": "browserData",
+    "number": 16,
+    "hasIndex": 15,
+    "offset": 120,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_NetworkInfo"
+   },
+   {
+    "name": "learnedWords",
+    "number": 17,
+    "hasIndex": 16,
+    "offset": 128,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_LearnedWords"
+   },
+   {
+    "name": "fileSystemInfo",
+    "number": 18,
+    "hasIndex": 17,
+    "offset": 136,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_FileSystemInfo"
+   },
+   {
+    "name": "encryptionInfo",
+    "number": 19,
+    "hasIndex": 18,
+    "offset": 144,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_EncryptionInfo"
+   },
+   {
+    "name": "locationIntegrityScan",
+    "number": 20,
+    "hasIndex": 19,
+    "offset": 152,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_LocationIntegrityScan"
+   },
+   {
+    "name": "wifiApsData",
+    "number": 21,
+    "hasIndex": 20,
+    "offset": 160,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_WifiApsData"
+   },
+   {
+    "name": "connectedWifiData",
+    "number": 22,
+    "hasIndex": 21,
+    "offset": 168,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_ConnectedWifiData"
+   },
+   {
+    "name": "rsMetric",
+    "number": 23,
+    "hasIndex": 22,
+    "offset": 176,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_RsMetricData"
+   }
+  ],
+  "storage": 192,
+  "other_strings": [
+   "RiskSentryInnerRequest",
+   "sessionId"
+  ]
+ },
+ "GPBMessage": {
+  "cls": "GPBMessage",
+  "name": "GPBMessage",
+  "parent": [],
+  "fields": [],
+  "storage": null,
+  "other_strings": [
+   "GPBMessage",
+   "internal"
+  ]
+ },
+ "RiskSentryInnerRequest_CommonFields": {
+  "cls": "RiskSentryInnerRequest_CommonFields",
+  "name": "CommonFields",
+  "parent": [
+   "RiskSentryInnerRequest"
+  ],
+  "fields": [
+   {
+    "name": "start",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 24,
+    "flags": 32,
+    "type": "int64",
+    "cls": null
+   },
+   {
+    "name": "end",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 32,
+    "flags": 32,
+    "type": "int64",
+    "cls": null
+   },
+   {
+    "name": "duration",
+    "number": 3,
+    "hasIndex": 2,
+    "offset": 4,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "errCode",
+    "number": 4,
+    "hasIndex": 3,
+    "offset": 8,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "errMsg",
+    "number": 5,
+    "hasIndex": 4,
+    "offset": 16,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   }
+  ],
+  "storage": null,
+  "other_strings": [
+   "CommonFields",
+   "start"
+  ]
+ },
+ "RiskSentryInnerRequest_NtpData": {
+  "cls": "RiskSentryInnerRequest_NtpData",
+  "name": "NtpData",
+  "parent": [
+   "RiskSentryInnerRequest"
+  ],
+  "fields": [
+   {
+    "name": "hostsArray",
+    "number": 1,
+    "hasIndex": 2147483647,
+    "offset": 8,
+    "flags": 2,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_NtpData_Host"
+   }
+  ],
+  "storage": 16,
+  "other_strings": [
+   "NtpData",
+   "hostsArray"
+  ]
+ },
+ "RiskSentryInnerRequest_LatencyData": {
+  "cls": "RiskSentryInnerRequest_LatencyData",
+  "name": "LatencyData",
+  "parent": [
+   "RiskSentryInnerRequest"
+  ],
+  "fields": [
+   {
+    "name": "deviceConnectionType",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_DeviceConnectionType"
+   },
+   {
+    "name": "HTTPMetrics",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 16,
+    "flags": 64,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_HttpMetrics"
+   },
+   {
+    "name": "stunMetrics",
+    "number": 3,
+    "hasIndex": 2,
+    "offset": 24,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_StunMetrics"
+   },
+   {
+    "name": "webSocketMetrics",
+    "number": 4,
+    "hasIndex": 3,
+    "offset": 32,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_WebSocketMetrics"
+   },
+   {
+    "name": "pingMetrics",
+    "number": 5,
+    "hasIndex": 4,
+    "offset": 40,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_PingMetrics"
+   },
+   {
+    "name": "locationsArray",
+    "number": 6,
+    "hasIndex": 2147483647,
+    "offset": 48,
+    "flags": 2,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_LocationData"
+   },
+   {
+    "name": "linkQuality",
+    "number": 7,
+    "hasIndex": 5,
+    "offset": 56,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_LinkQualityData"
+   }
+  ],
+  "storage": null,
+  "other_strings": [
+   "LatencyData",
+   "deviceConnectionType"
+  ]
+ },
+ "RiskSentryInnerRequest_WebSocketMetrics_Packet": {
+  "cls": "RiskSentryInnerRequest_WebSocketMetrics_Packet",
+  "name": "Packet",
+  "parent": [
+   "RiskSentryInnerRequest_WebSocketMetrics"
+  ],
+  "fields": [
+   {
+    "name": "metrics",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_CommonFields"
+   }
+  ],
+  "storage": 16,
+  "other_strings": [
+   "Packet",
+   "metrics"
+  ]
+ },
+ "RiskSentryInnerRequest_InteractionData": {
+  "cls": "RiskSentryInnerRequest_InteractionData",
+  "name": "InteractionData",
+  "parent": [
+   "RiskSentryInnerRequest"
+  ],
+  "fields": [
+   {
+    "name": "touchEventsArray",
+    "number": 1,
+    "hasIndex": 2147483647,
+    "offset": 8,
+    "flags": 2,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_InteractionData_TouchEvent"
+   },
+   {
+    "name": "mouseEventsArray",
+    "number": 2,
+    "hasIndex": 2147483647,
+    "offset": 16,
+    "flags": 2,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_InteractionData_MouseEvent"
+   },
+   {
+    "name": "pointerEventsArray",
+    "number": 3,
+    "hasIndex": 2147483647,
+    "offset": 24,
+    "flags": 2,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_InteractionData_PointerEvent"
+   }
+  ],
+  "storage": null,
+  "other_strings": [
+   "InteractionData",
+   "touchEventsArray"
+  ]
+ },
+ "GPBDuration": {
+  "cls": "GPBDuration",
+  "name": "Duration",
+  "parent": [],
+  "fields": [
+   {
+    "name": "seconds",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 32,
+    "type": "int64",
+    "cls": null
+   },
+   {
+    "name": "nanos",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 4,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   }
+  ],
+  "storage": 16,
+  "other_strings": [
+   "Duration",
+   "google.protobuf",
+   "seconds"
+  ]
+ },
+ "GPBSourceContext": {
+  "cls": "GPBSourceContext",
+  "name": "SourceContext",
+  "parent": [],
+  "fields": [
+   {
+    "name": "fileName",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   }
+  ],
+  "storage": 16,
+  "other_strings": [
+   "SourceContext",
+   "google.protobuf",
+   "fileName"
+  ]
+ },
+ "RiskSentryInnerRequest_WifiApsData_AccessPoint": {
+  "cls": "RiskSentryInnerRequest_WifiApsData_AccessPoint",
+  "name": "AccessPoint",
+  "parent": [
+   "RiskSentryInnerRequest_WifiApsData"
+  ],
+  "fields": [
+   {
+    "name": "bssid",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 40,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "signalStrength",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 4,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "timestamp",
+    "number": 3,
+    "hasIndex": 2,
+    "offset": 80,
+    "flags": 32,
+    "type": "int64",
+    "cls": null
+   },
+   {
+    "name": "frequency",
+    "number": 4,
+    "hasIndex": 3,
+    "offset": 8,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "ssid",
+    "number": 5,
+    "hasIndex": 4,
+    "offset": 48,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "capacities",
+    "number": 6,
+    "hasIndex": 5,
+    "offset": 56,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "standard",
+    "number": 7,
+    "hasIndex": 6,
+    "offset": 64,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "securityTypes",
+    "number": 8,
+    "hasIndex": 7,
+    "offset": 72,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "centerFreq0",
+    "number": 9,
+    "hasIndex": 8,
+    "offset": 12,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "centerFreq1",
+    "number": 10,
+    "hasIndex": 9,
+    "offset": 16,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "channelWidth",
+    "number": 11,
+    "hasIndex": 10,
+    "offset": 20,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "is80211McResponder",
+    "number": 12,
+    "hasIndex": 11,
+    "offset": 24,
+    "flags": 96,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "isPasspointNetwork",
+    "number": 13,
+    "hasIndex": 12,
+    "offset": 28,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "apMloLinkId",
+    "number": 14,
+    "hasIndex": 13,
+    "offset": 32,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   }
+  ],
+  "storage": null,
+  "other_strings": [
+   "AccessPoint",
+   "bssid"
+  ]
+ },
+ "RiskSentryInnerRequest_PingMetrics_Packet": {
+  "cls": "RiskSentryInnerRequest_PingMetrics_Packet",
+  "name": "Packet",
+  "parent": [
+   "RiskSentryInnerRequest_PingMetrics"
+  ],
+  "fields": [
+   {
+    "name": "icmpSeq",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 4,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "bytes",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 8,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "time",
+    "number": 3,
+    "hasIndex": 2,
+    "offset": 12,
+    "flags": 32,
+    "type": "float",
+    "cls": null
+   },
+   {
+    "name": "ttl",
+    "number": 4,
+    "hasIndex": 3,
+    "offset": 16,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   }
+  ],
+  "storage": 20,
+  "other_strings": [
+   "Packet",
+   "icmpSeq"
+  ]
+ },
+ "RiskSentryInnerRequest_AppInfo_Permissions": {
+  "cls": "RiskSentryInnerRequest_AppInfo_Permissions",
+  "name": "Permissions",
+  "parent": [
+   "RiskSentryInnerRequest_AppInfo"
+  ],
+  "fields": [
+   {
+    "name": "coarseLocation",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 1,
+    "flags": 32,
+    "type": "bool",
+    "cls": null
+   },
+   {
+    "name": "fineLocation",
+    "number": 2,
+    "hasIndex": 2,
+    "offset": 3,
+    "flags": 32,
+    "type": "bool",
+    "cls": null
+   },
+   {
+    "name": "backgroundLocation",
+    "number": 3,
+    "hasIndex": 4,
+    "offset": 5,
+    "flags": 32,
+    "type": "bool",
+    "cls": null
+   },
+   {
+    "name": "geolocation",
+    "number": 4,
+    "hasIndex": 6,
+    "offset": 8,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   }
+  ],
+  "storage": 16,
+  "other_strings": [
+   "Permissions",
+   "coarseLocation"
+  ]
+ },
+ "RiskSentryInnerRequest_DeviceInfo": {
+  "cls": "RiskSentryInnerRequest_DeviceInfo",
+  "name": "DeviceInfo",
+  "parent": [
+   "RiskSentryInnerRequest"
+  ],
+  "fields": [
+   {
+    "name": "deviceUuid",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "deviceName",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 16,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "timezone",
+    "number": 3,
+    "hasIndex": 2,
+    "offset": 24,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "timezoneFormat",
+    "number": 4,
+    "hasIndex": 3,
+    "offset": 32,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "timezoneOffset",
+    "number": 5,
+    "hasIndex": 4,
+    "offset": 4,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "languagesArray",
+    "number": 6,
+    "hasIndex": 2147483647,
+    "offset": 40,
+    "flags": 2,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "language",
+    "number": 7,
+    "hasIndex": 5,
+    "offset": 48,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "timeIso",
+    "number": 8,
+    "hasIndex": 6,
+    "offset": 56,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "timeFormat",
+    "number": 9,
+    "hasIndex": 7,
+    "offset": 64,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "timeElapse",
+    "number": 10,
+    "hasIndex": 8,
+    "offset": 72,
+    "flags": 32,
+    "type": "int64",
+    "cls": null
+   }
+  ],
+  "storage": null,
+  "other_strings": [
+   "DeviceInfo",
+   "deviceUuid"
+  ]
+ },
+ "RiskSentryInnerRequest_NetworkInfo": {
+  "cls": "RiskSentryInnerRequest_NetworkInfo",
+  "name": "NetworkInfo",
+  "parent": [
+   "RiskSentryInnerRequest"
+  ],
+  "fields": [
+   {
+    "name": "mobileConnectionType",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_MobileConnectionType"
+   },
+   {
+    "name": "deviceConnectionType",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 16,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_DeviceConnectionType"
+   }
+  ],
+  "storage": 24,
+  "other_strings": [
+   "NetworkInfo",
+   "mobileConnectionType"
+  ]
+ },
+ "GPBEnumValue": {
+  "cls": "GPBEnumValue",
+  "name": "EnumValue",
+  "parent": [],
+  "fields": [
+   {
+    "name": "name",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "number",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 4,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "optionsArray",
+    "number": 3,
+    "hasIndex": 2147483647,
+    "offset": 16,
+    "flags": 2,
+    "type": "message",
+    "cls": "GPBOption"
+   }
+  ],
+  "storage": 24,
+  "other_strings": [
+   "EnumValue",
+   "google.protobuf",
+   "name"
+  ]
+ },
+ "RiskSentryInnerRequest_LocationIntegrityScan": {
+  "cls": "RiskSentryInnerRequest_LocationIntegrityScan",
+  "name": "LocationIntegrityScan",
+  "parent": [
+   "RiskSentryInnerRequest"
+  ],
+  "fields": [
+   {
+    "name": "isSpoofed",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 1,
+    "flags": 32,
+    "type": "bool",
+    "cls": null
+   },
+   {
+    "name": "scanDurations",
+    "number": 2,
+    "hasIndex": 2,
+    "offset": 16,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "timeoutCount",
+    "number": 3,
+    "hasIndex": 3,
+    "offset": 4,
+    "flags": 32,
+    "type": "uint32",
+    "cls": null
+   },
+   {
+    "name": "deniedCount",
+    "number": 4,
+    "hasIndex": 4,
+    "offset": 8,
+    "flags": 32,
+    "type": "uint32",
+    "cls": null
+   },
+   {
+    "name": "sameTimestampCount",
+    "number": 5,
+    "hasIndex": 5,
+    "offset": 12,
+    "flags": 32,
+    "type": "uint32",
+    "cls": null
+   }
+  ],
+  "storage": 24,
+  "other_strings": [
+   "LocationIntegrityScan",
+   "isSpoofed"
+  ]
+ },
+ "GPBOption": {
+  "cls": "GPBOption",
+  "name": "Option",
+  "parent": [],
+  "fields": [
+   {
+    "name": "name",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "value",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 16,
+    "flags": 0,
+    "type": "message",
+    "cls": "GPBAny"
+   }
+  ],
+  "storage": 24,
+  "other_strings": [
+   "Option",
+   "google.protobuf",
+   "name"
+  ]
+ },
+ "RiskSentryInnerRequest_SdkInfo": {
+  "cls": "RiskSentryInnerRequest_SdkInfo",
+  "name": "SdkInfo",
+  "parent": [
+   "RiskSentryInnerRequest"
+  ],
+  "fields": [
+   {
+    "name": "version",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "buildNumber",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 16,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "buildType",
+    "number": 3,
+    "hasIndex": 2,
+    "offset": 24,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "buildDate",
+    "number": 4,
+    "hasIndex": 3,
+    "offset": 32,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   }
+  ],
+  "storage": null,
+  "other_strings": [
+   "SdkInfo",
+   "version"
+  ]
+ },
+ "RiskSentryInnerRequest_HttpMetrics": {
+  "cls": "RiskSentryInnerRequest_HttpMetrics",
+  "name": "HttpMetrics",
+  "parent": [
+   "RiskSentryInnerRequest"
+  ],
+  "fields": [
+   {
+    "name": "dataArray",
+    "number": 1,
+    "hasIndex": 2147483647,
+    "offset": 8,
+    "flags": 2,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_HttpMetrics_Data"
+   },
+   {
+    "name": "supportOkhttp",
+    "number": 2,
+    "hasIndex": 0,
+    "offset": 1,
+    "flags": 32,
+    "type": "bool",
+    "cls": null
+   },
+   {
+    "name": "timestamp",
+    "number": 3,
+    "hasIndex": 2,
+    "offset": 16,
+    "flags": 32,
+    "type": "int64",
+    "cls": null
+   }
+  ],
+  "storage": 24,
+  "other_strings": [
+   "HttpMetrics",
+   "dataArray"
+  ]
+ },
+ "RiskSentryInnerRequest_LocationHistory": {
+  "cls": "RiskSentryInnerRequest_LocationHistory",
+  "name": "LocationHistory",
+  "parent": [
+   "RiskSentryInnerRequest"
+  ],
+  "fields": [
+   {
+    "name": "locationsArray",
+    "number": 1,
+    "hasIndex": 2147483647,
+    "offset": 8,
+    "flags": 2,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_LocationData"
+   }
+  ],
+  "storage": 16,
+  "other_strings": [
+   "LocationHistory",
+   "locationsArray"
+  ]
+ },
+ "RiskSentryInnerRequest_InteractionData_PointerEvent": {
+  "cls": "RiskSentryInnerRequest_InteractionData_PointerEvent",
+  "name": "PointerEvent",
+  "parent": [
+   "RiskSentryInnerRequest_InteractionData"
+  ],
+  "fields": [
+   {
+    "name": "ts",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 24,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "dt",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 32,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "x",
+    "number": 3,
+    "hasIndex": 2,
+    "offset": 40,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "y",
+    "number": 4,
+    "hasIndex": 3,
+    "offset": 48,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "dx",
+    "number": 5,
+    "hasIndex": 4,
+    "offset": 56,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "dy",
+    "number": 6,
+    "hasIndex": 5,
+    "offset": 64,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "speed",
+    "number": 7,
+    "hasIndex": 6,
+    "offset": 72,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "pointerType",
+    "number": 8,
+    "hasIndex": 7,
+    "offset": 16,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "pointerId",
+    "number": 9,
+    "hasIndex": 8,
+    "offset": 4,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "buttons",
+    "number": 10,
+    "hasIndex": 9,
+    "offset": 8,
+    "flags": 32,
+    "type": "uint32",
+    "cls": null
+   },
+   {
+    "name": "pressure",
+    "number": 11,
+    "hasIndex": 10,
+    "offset": 12,
+    "flags": 32,
+    "type": "float",
+    "cls": null
+   }
+  ],
+  "storage": null,
+  "other_strings": [
+   "PointerEvent",
+   "ts"
+  ]
+ },
+ "RiskSentryInnerRequest_LinkQualityData": {
+  "cls": "RiskSentryInnerRequest_LinkQualityData",
+  "name": "LinkQualityData",
+  "parent": [
+   "RiskSentryInnerRequest"
+  ],
+  "fields": [
+   {
+    "name": "value",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 4,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "timestamp",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 8,
+    "flags": 32,
+    "type": "int64",
+    "cls": null
+   }
+  ],
+  "storage": 16,
+  "other_strings": [
+   "LinkQualityData",
+   "value"
+  ]
+ },
+ "RiskSentryInnerRequest_MobileConnectionType": {
+  "cls": "RiskSentryInnerRequest_MobileConnectionType",
+  "name": "MobileConnectionType",
+  "parent": [
+   "RiskSentryInnerRequest"
+  ],
+  "fields": [
+   {
+    "name": "downlink",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "downlinkMax",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 16,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "effectiveType",
+    "number": 3,
+    "hasIndex": 2,
+    "offset": 24,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "rtt",
+    "number": 4,
+    "hasIndex": 3,
+    "offset": 32,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "saveData",
+    "number": 5,
+    "hasIndex": 4,
+    "offset": 40,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "type",
+    "number": 6,
+    "hasIndex": 5,
+    "offset": 48,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   }
+  ],
+  "storage": null,
+  "other_strings": [
+   "MobileConnectionType",
+   "downlink"
+  ]
+ },
+ "RiskSentryInnerRequest_WebSocketMetrics_Data": {
+  "cls": "RiskSentryInnerRequest_WebSocketMetrics_Data",
+  "name": "Data",
+  "parent": [
+   "RiskSentryInnerRequest_WebSocketMetrics"
+  ],
+  "fields": [
+   {
+    "name": "metrics",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_CommonFields"
+   },
+   {
+    "name": "URL",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 16,
+    "flags": 96,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "packetsArray",
+    "number": 3,
+    "hasIndex": 2147483647,
+    "offset": 24,
+    "flags": 2,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_WebSocketMetrics_Packet"
+   }
+  ],
+  "storage": null,
+  "other_strings": [
+   "Data",
+   "metrics"
+  ]
+ },
+ "GPBDoubleValue": {
+  "cls": "GPBDoubleValue",
+  "name": "DoubleValue",
+  "parent": [],
+  "fields": [
+   {
+    "name": "value",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   }
+  ],
+  "storage": 16,
+  "other_strings": [
+   "DoubleValue",
+   "google.protobuf",
+   "value"
+  ]
+ },
+ "GPBEnum": {
+  "cls": "GPBEnum",
+  "name": "Enum",
+  "parent": [],
+  "fields": [
+   {
+    "name": "name",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "enumvalueArray",
+    "number": 2,
+    "hasIndex": 2147483647,
+    "offset": 16,
+    "flags": 2,
+    "type": "message",
+    "cls": "GPBEnumValue"
+   },
+   {
+    "name": "optionsArray",
+    "number": 3,
+    "hasIndex": 2147483647,
+    "offset": 24,
+    "flags": 2,
+    "type": "message",
+    "cls": "GPBOption"
+   },
+   {
+    "name": "sourceContext",
+    "number": 4,
+    "hasIndex": 1,
+    "offset": 32,
+    "flags": 0,
+    "type": "message",
+    "cls": "GPBSourceContext"
+   },
+   {
+    "name": "syntax",
+    "number": 5,
+    "hasIndex": 2,
+    "offset": 4,
+    "flags": 32,
+    "type": "enum",
+    "cls": "sub_478C84"
+   },
+   {
+    "name": "edition",
+    "number": 6,
+    "hasIndex": 3,
+    "offset": 40,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   }
+  ],
+  "storage": null,
+  "other_strings": [
+   "Enum",
+   "google.protobuf",
+   "name"
+  ]
+ },
+ "GPBMixin": {
+  "cls": "GPBMixin",
+  "name": "Mixin",
+  "parent": [],
+  "fields": [
+   {
+    "name": "name",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "root",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 16,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   }
+  ],
+  "storage": 24,
+  "other_strings": [
+   "Mixin",
+   "google.protobuf",
+   "name"
+  ]
+ },
+ "GPBStruct": {
+  "cls": "GPBStruct",
+  "name": "Struct",
+  "parent": [],
+  "fields": [
+   {
+    "name": "fields",
+    "number": 1,
+    "hasIndex": 2147483647,
+    "offset": 8,
+    "flags": 3072,
+    "type": "message",
+    "cls": "GPBValue"
+   }
+  ],
+  "storage": 16,
+  "other_strings": [
+   "Struct",
+   "google.protobuf",
+   "fields"
+  ]
+ },
+ "GPBApi": {
+  "cls": "GPBApi",
+  "name": "Api",
+  "parent": [],
+  "fields": [
+   {
+    "name": "name",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "methodsArray",
+    "number": 2,
+    "hasIndex": 2147483647,
+    "offset": 16,
+    "flags": 2,
+    "type": "message",
+    "cls": "GPBMethod"
+   },
+   {
+    "name": "optionsArray",
+    "number": 3,
+    "hasIndex": 2147483647,
+    "offset": 24,
+    "flags": 2,
+    "type": "message",
+    "cls": "GPBOption"
+   },
+   {
+    "name": "version",
+    "number": 4,
+    "hasIndex": 1,
+    "offset": 32,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "sourceContext",
+    "number": 5,
+    "hasIndex": 2,
+    "offset": 40,
+    "flags": 0,
+    "type": "message",
+    "cls": "GPBSourceContext"
+   },
+   {
+    "name": "mixinsArray",
+    "number": 6,
+    "hasIndex": 2147483647,
+    "offset": 48,
+    "flags": 2,
+    "type": "message",
+    "cls": "GPBMixin"
+   },
+   {
+    "name": "syntax",
+    "number": 7,
+    "hasIndex": 3,
+    "offset": 4,
+    "flags": 32,
+    "type": "enum",
+    "cls": "sub_478C84"
+   },
+   {
+    "name": "edition",
+    "number": 8,
+    "hasIndex": 4,
+    "offset": 56,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   }
+  ],
+  "storage": null,
+  "other_strings": [
+   "Api",
+   "google.protobuf",
+   "name"
+  ]
+ },
+ "RiskSentryInnerRequest_DeviceConnectionType": {
+  "cls": "RiskSentryInnerRequest_DeviceConnectionType",
+  "name": "DeviceConnectionType",
+  "parent": [
+   "RiskSentryInnerRequest"
+  ],
+  "fields": [
+   {
+    "name": "type",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "isRoaming",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 2,
+    "flags": 32,
+    "type": "bool",
+    "cls": null
+   },
+   {
+    "name": "timestamp",
+    "number": 3,
+    "hasIndex": 3,
+    "offset": 16,
+    "flags": 32,
+    "type": "int64",
+    "cls": null
+   }
+  ],
+  "storage": 24,
+  "other_strings": [
+   "DeviceConnectionType",
+   "type"
+  ]
+ },
+ "RiskSentryInnerRequest_NtpData_Host": {
+  "cls": "RiskSentryInnerRequest_NtpData_Host",
+  "name": "Host",
+  "parent": [
+   "RiskSentryInnerRequest_NtpData"
+  ],
+  "fields": [
+   {
+    "name": "name",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 24,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "ip",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 32,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "event",
+    "number": 3,
+    "hasIndex": 2,
+    "offset": 40,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "offset",
+    "number": 4,
+    "hasIndex": 3,
+    "offset": 4,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "timestamp",
+    "number": 5,
+    "hasIndex": 4,
+    "offset": 80,
+    "flags": 32,
+    "type": "int64",
+    "cls": null
+   },
+   {
+    "name": "ntpTimestamp",
+    "number": 6,
+    "hasIndex": 5,
+    "offset": 88,
+    "flags": 32,
+    "type": "int64",
+    "cls": null
+   },
+   {
+    "name": "utcDate",
+    "number": 7,
+    "hasIndex": 6,
+    "offset": 48,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "ntpUtcDate",
+    "number": 8,
+    "hasIndex": 7,
+    "offset": 56,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "localDate",
+    "number": 9,
+    "hasIndex": 8,
+    "offset": 64,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "ntpLocalDate",
+    "number": 10,
+    "hasIndex": 9,
+    "offset": 72,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "ntpRoundTrip",
+    "number": 11,
+    "hasIndex": 10,
+    "offset": 8,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "dnsTime",
+    "number": 12,
+    "hasIndex": 11,
+    "offset": 12,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "ipAge",
+    "number": 13,
+    "hasIndex": 12,
+    "offset": 16,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   }
+  ],
+  "storage": null,
+  "other_strings": [
+   "Host",
+   "name"
+  ]
+ },
+ "RiskSentryInnerRequest_WifiApsData": {
+  "cls": "RiskSentryInnerRequest_WifiApsData",
+  "name": "WifiApsData",
+  "parent": [
+   "RiskSentryInnerRequest"
+  ],
+  "fields": [
+   {
+    "name": "metrics",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_CommonFields"
+   },
+   {
+    "name": "accessPointsArray",
+    "number": 2,
+    "hasIndex": 2147483647,
+    "offset": 16,
+    "flags": 2,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_WifiApsData_AccessPoint"
+   }
+  ],
+  "storage": 24,
+  "other_strings": [
+   "WifiApsData",
+   "metrics"
+  ]
+ },
+ "RiskSentryInnerRequest_InteractionData_MouseEvent": {
+  "cls": "RiskSentryInnerRequest_InteractionData_MouseEvent",
+  "name": "MouseEvent",
+  "parent": [
+   "RiskSentryInnerRequest_InteractionData"
+  ],
+  "fields": [
+   {
+    "name": "ts",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "dt",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 16,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "x",
+    "number": 3,
+    "hasIndex": 2,
+    "offset": 24,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "y",
+    "number": 4,
+    "hasIndex": 3,
+    "offset": 32,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "dx",
+    "number": 5,
+    "hasIndex": 4,
+    "offset": 40,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "dy",
+    "number": 6,
+    "hasIndex": 5,
+    "offset": 48,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "speed",
+    "number": 7,
+    "hasIndex": 6,
+    "offset": 56,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "buttons",
+    "number": 8,
+    "hasIndex": 7,
+    "offset": 4,
+    "flags": 32,
+    "type": "uint32",
+    "cls": null
+   }
+  ],
+  "storage": null,
+  "other_strings": [
+   "MouseEvent",
+   "ts"
+  ]
+ },
+ "RiskSentryInnerRequest_VpnData": {
+  "cls": "RiskSentryInnerRequest_VpnData",
+  "name": "VpnData",
+  "parent": [
+   "RiskSentryInnerRequest"
+  ],
+  "fields": [
+   {
+    "name": "metrics",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 0,
+    "type": "message",
+    "cls": "RiskSentryInnerRequest_CommonFields"
+   },
+   {
+    "name": "connectionStatus",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 4,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "protocols",
+    "number": 3,
+    "hasIndex": 2,
+    "offset": 16,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   }
+  ],
+  "storage": 24,
+  "other_strings": [
+   "VpnData",
+   "metrics"
+  ]
+ },
+ "RiskSentryInnerResponse": {
+  "cls": "RiskSentryInnerResponse",
+  "name": "RiskSentryInnerResponse",
+  "parent": [],
+  "fields": [
+   {
+    "name": "resId",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 8,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "isSuspicious",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 2,
+    "flags": 32,
+    "type": "bool",
+    "cls": null
+   },
+   {
+    "name": "shouldReloadConfig",
+    "number": 3,
+    "hasIndex": 3,
+    "offset": 4,
+    "flags": 32,
+    "type": "bool",
+    "cls": null
+   },
+   {
+    "name": "solution",
+    "number": 4,
+    "hasIndex": 5,
+    "offset": 16,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   }
+  ],
+  "storage": 24,
+  "other_strings": [
+   "RiskSentryInnerResponse",
+   "resId"
+  ]
+ },
+ "GPBValue": {
+  "cls": "GPBValue",
+  "name": "Value",
+  "parent": [],
+  "fields": [
+   {
+    "name": "nullValue",
+    "number": 1,
+    "hasIndex": -1,
+    "offset": 8,
+    "flags": 0,
+    "type": "enum",
+    "cls": "sub_485AAC"
+   },
+   {
+    "name": "numberValue",
+    "number": 2,
+    "hasIndex": -1,
+    "offset": 40,
+    "flags": 0,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "stringValue",
+    "number": 3,
+    "hasIndex": -1,
+    "offset": 16,
+    "flags": 0,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "boolValue",
+    "number": 4,
+    "hasIndex": -1,
+    "offset": 0,
+    "flags": 0,
+    "type": "bool",
+    "cls": null
+   },
+   {
+    "name": "structValue",
+    "number": 5,
+    "hasIndex": -1,
+    "offset": 24,
+    "flags": 0,
+    "type": "message",
+    "cls": "GPBStruct"
+   },
+   {
+    "name": "listValue",
+    "number": 6,
+    "hasIndex": -1,
+    "offset": 32,
+    "flags": 0,
+    "type": "message",
+    "cls": "GPBListValue"
+   }
+  ],
+  "storage": null,
+  "other_strings": [
+   "Value",
+   "google.protobuf",
+   "nullValue",
+   "kind"
+  ]
+ },
+ "RiskSentryInnerRequest_LocationData": {
+  "cls": "RiskSentryInnerRequest_LocationData",
+  "name": "LocationData",
+  "parent": [
+   "RiskSentryInnerRequest"
+  ],
+  "fields": [
+   {
+    "name": "lat",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 16,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "lon",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 24,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "acc",
+    "number": 3,
+    "hasIndex": 2,
+    "offset": 32,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "verticalAcc",
+    "number": 4,
+    "hasIndex": 3,
+    "offset": 40,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "alt",
+    "number": 5,
+    "hasIndex": 4,
+    "offset": 48,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "speed",
+    "number": 6,
+    "hasIndex": 5,
+    "offset": 56,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "timestamp",
+    "number": 7,
+    "hasIndex": 6,
+    "offset": 64,
+    "flags": 32,
+    "type": "int64",
+    "cls": null
+   },
+   {
+    "name": "isPreciseLocation",
+    "number": 8,
+    "hasIndex": 7,
+    "offset": 8,
+    "flags": 32,
+    "type": "bool",
+    "cls": null
+   },
+   {
+    "name": "bearing",
+    "number": 9,
+    "hasIndex": 9,
+    "offset": 72,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "bearingAcc",
+    "number": 10,
+    "hasIndex": 10,
+    "offset": 80,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "mslAlt",
+    "number": 11,
+    "hasIndex": 11,
+    "offset": 88,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "mslAltAcc",
+    "number": 12,
+    "hasIndex": 12,
+    "offset": 96,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "ellipsoidalAltitude",
+    "number": 13,
+    "hasIndex": 13,
+    "offset": 104,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "isProducedByAccessory",
+    "number": 14,
+    "hasIndex": 14,
+    "offset": 15,
+    "flags": 32,
+    "type": "bool",
+    "cls": null
+   },
+   {
+    "name": "isSimulatedBySoftware",
+    "number": 15,
+    "hasIndex": 16,
+    "offset": 17,
+    "flags": 32,
+    "type": "bool",
+    "cls": null
+   },
+   {
+    "name": "sequence",
+    "number": 16,
+    "hasIndex": 18,
+    "offset": 4,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "courseAccuracy",
+    "number": 17,
+    "hasIndex": 19,
+    "offset": 112,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "speedAccuracy",
+    "number": 18,
+    "hasIndex": 20,
+    "offset": 120,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "course",
+    "number": 19,
+    "hasIndex": 21,
+    "offset": 128,
+    "flags": 32,
+    "type": "double",
+    "cls": null
+   },
+   {
+    "name": "provider",
+    "number": 20,
+    "hasIndex": 22,
+    "offset": 8,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   }
+  ],
+  "storage": 136,
+  "other_strings": [
+   "LocationData",
+   "lat"
+  ]
+ },
+ "GPBField": {
+  "cls": "GPBField",
+  "name": "Field",
+  "parent": [],
+  "fields": [
+   {
+    "name": "kind",
+    "number": 1,
+    "hasIndex": 0,
+    "offset": 4,
+    "flags": 32,
+    "type": "enum",
+    "cls": "sub_18B50C"
+   },
+   {
+    "name": "cardinality",
+    "number": 2,
+    "hasIndex": 1,
+    "offset": 8,
+    "flags": 32,
+    "type": "enum",
+    "cls": "sub_776C8"
+   },
+   {
+    "name": "number",
+    "number": 3,
+    "hasIndex": 2,
+    "offset": 12,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "name",
+    "number": 4,
+    "hasIndex": 3,
+    "offset": 24,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "typeURL",
+    "number": 6,
+    "hasIndex": 4,
+    "offset": 32,
+    "flags": 96,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "oneofIndex",
+    "number": 7,
+    "hasIndex": 5,
+    "offset": 16,
+    "flags": 32,
+    "type": "int32",
+    "cls": null
+   },
+   {
+    "name": "packed",
+    "number": 8,
+    "hasIndex": 6,
+    "offset": 7,
+    "flags": 32,
+    "type": "bool",
+    "cls": null
+   },
+   {
+    "name": "optionsArray",
+    "number": 9,
+    "hasIndex": 2147483647,
+    "offset": 40,
+    "flags": 2,
+    "type": "message",
+    "cls": "GPBOption"
+   },
+   {
+    "name": "jsonName",
+    "number": 10,
+    "hasIndex": 8,
+    "offset": 48,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   },
+   {
+    "name": "defaultValue",
+    "number": 11,
+    "hasIndex": 9,
+    "offset": 56,
+    "flags": 32,
+    "type": "string",
+    "cls": null
+   }
+  ],
+  "storage": null,
+  "other_strings": [
+   "Field",
+   "google.protobuf",
+   "kind"
+  ]
+ }
+}

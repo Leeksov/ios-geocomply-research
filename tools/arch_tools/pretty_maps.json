@@ -1,0 +1,818 @@
+{
+ "classes": {
+  "GCMyIPService": {
+   "renamed": "t_uZEvS6x",
+   "votes": {
+    "t_uZEvS6x": 21
+   }
+  },
+  "GCRiskSentryManager": {
+   "renamed": "uj4MXtp7",
+   "votes": {
+    "uj4MXtp7": 16
+   }
+  },
+  "GCRiskSentryConfigManager": {
+   "renamed": "jFD0wOu9t",
+   "votes": {
+    "jFD0wOu9t": 8
+   }
+  },
+  "GCCheckingConfigurationOperation": {
+   "renamed": "ozuTQaQBE",
+   "votes": {
+    "ozuTQaQBE": 8
+   }
+  },
+  "GCNetworkStatusMonitor": {
+   "renamed": "JR65AVj_",
+   "votes": {
+    "JR65AVj_": 9
+   }
+  },
+  "GCNearbyBeaconScanner": {
+   "renamed": "GrYXg18rTNq",
+   "votes": {
+    "GrYXg18rTNq": 19
+   }
+  },
+  "GCMagnetometerManager": {
+   "renamed": "kSCfOj9ZCOR",
+   "votes": {
+    "kSCfOj9ZCOR": 2
+   }
+  },
+  "GCDeviceSignalsOperation": {
+   "renamed": "pb5wRpZn",
+   "votes": {
+    "pb5wRpZn": 3
+   }
+  },
+  "GCRiskSentryDataCollectionScheduler": {
+   "renamed": "ADO3g5SOdJ",
+   "votes": {
+    "ADO3g5SOdJ": 6
+   }
+  },
+  "GCAuthChallengeDetector": {
+   "renamed": "Q3z4YNvwmm",
+   "votes": {
+    "Q3z4YNvwmm": 2
+   }
+  },
+  "GeoComplyClientInternal": {
+   "renamed": "i5TgNxcJ1c6w",
+   "votes": {
+    "i5TgNxcJ1c6w": 39
+   }
+  },
+  "GCLocationOperation": {
+   "renamed": "uD2jXpKoP",
+   "votes": {
+    "uD2jXpKoP": 5
+   }
+  },
+  "GCHttpTask": {
+   "renamed": "YLgAP5nbc",
+   "votes": {
+    "YLgAP5nbc": 10
+   }
+  },
+  "GCLocationManager": {
+   "renamed": "mKT4aqHKmk",
+   "votes": {
+    "mKT4aqHKmk": 27
+   }
+  },
+  "GCBootstrapLicenseManager": {
+   "renamed": "uM3nPxPyW",
+   "votes": {
+    "uM3nPxPyW": 6
+   }
+  },
+  "GCBootstrapLicenseCDNLoader": {
+   "renamed": "t5aw4oOV5Cb",
+   "votes": {
+    "t5aw4oOV5Cb": 5
+   }
+  },
+  "GCGyroscopeManager": {
+   "renamed": "dI_KrLucl",
+   "votes": {
+    "dI_KrLucl": 2
+   }
+  },
+  "GCRiskSentryInitializer": {
+   "renamed": "hZtzxbQSoV_",
+   "votes": {
+    "hZtzxbQSoV_": 11
+   }
+  },
+  "GCNetwork602ErrorOperation": {
+   "renamed": "dmiDnjiR",
+   "votes": {
+    "dmiDnjiR": 1
+   }
+  },
+  "GCMoreInfoOperation": {
+   "renamed": "rKHkPtxz7KAF",
+   "votes": {
+    "rKHkPtxz7KAF": 8
+   }
+  },
+  "GCPackageSubmissionOperation": {
+   "renamed": "dcEs18oyiwkR",
+   "votes": {
+    "dcEs18oyiwkR": 13
+   }
+  },
+  "GCRSWifiInfoOperation": {
+   "renamed": "g0b2dexnIg",
+   "votes": {
+    "g0b2dexnIg": 4
+   }
+  },
+  "GCStunManager": {
+   "renamed": "yxzzhC4_l",
+   "votes": {
+    "yxzzhC4_l": 6
+   }
+  },
+  "GCSDKOperation": {
+   "renamed": "dUmBzyZk_",
+   "votes": {
+    "dUmBzyZk_": 3
+   }
+  },
+  "GCRiskSentryDataSubmissionScheduler": {
+   "renamed": "JhMLSTzfB",
+   "votes": {
+    "JhMLSTzfB": 7
+   }
+  },
+  "GCRiskSentryLogger": {
+   "renamed": "vk5VVZSTT",
+   "votes": {
+    "vk5VVZSTT": 2
+   }
+  },
+  "GCGeoPacketProcessor": {
+   "renamed": "pcJR1sfDZ",
+   "votes": {
+    "pcJR1sfDZ": 4
+   }
+  },
+  "GCRiskSentryDataSubmitter": {
+   "renamed": "qhXuw2ND3y6",
+   "votes": {
+    "qhXuw2ND3y6": 3
+   }
+  },
+  "GCRiskSentryConfigNetworkLoader": {
+   "renamed": "YPrZy1qOriTX",
+   "votes": {
+    "YPrZy1qOriTX": 3
+   }
+  },
+  "GCLogger": {
+   "renamed": "I4S63NhiDbO6",
+   "votes": {
+    "I4S63NhiDbO6": 1
+   }
+  },
+  "GCCacheConfigurationManager": {
+   "renamed": "fUj3u035HIS",
+   "votes": {
+    "fUj3u035HIS": 5
+   }
+  },
+  "GCGeoLocationRequestOperation": {
+   "renamed": "k7f45eX2D9Y",
+   "votes": {
+    "k7f45eX2D9Y": 1
+   }
+  },
+  "GCReverseEngineeringDetectionOperation": {
+   "renamed": "QrOrh7Npq",
+   "votes": {
+    "QrOrh7Npq": 3
+   }
+  },
+  "GCAbsoluteBarometerManager": {
+   "renamed": "eRIZqoj0Siy",
+   "votes": {
+    "eRIZqoj0Siy": 2
+   }
+  },
+  "GCRiskSentryDataPool": {
+   "renamed": "PkOIwo9PJu",
+   "votes": {
+    "PkOIwo9PJu": 3
+   }
+  },
+  "GCLatencyBasedDetector": {
+   "renamed": "mjLgs4juSWO",
+   "votes": {
+    "mjLgs4juSWO": 8
+   }
+  },
+  "GCRiskSentryDataCollector": {
+   "renamed": "IVNPUYQ4PF0",
+   "votes": {
+    "IVNPUYQ4PF0": 10
+   }
+  },
+  "GCSntpManager": {
+   "renamed": "pA4qZIPiDxW",
+   "votes": {
+    "pA4qZIPiDxW": 4
+   }
+  },
+  "GCTimeRecorder": {
+   "renamed": "wyixaADk",
+   "votes": {
+    "wyixaADk": 2
+   }
+  },
+  "GCConfigurationOperation": {
+   "renamed": "VRshNmeAM",
+   "votes": {
+    "VRshNmeAM": 7
+   }
+  },
+  "GCBluetoothManager": {
+   "renamed": "eiHS5Hr0EF",
+   "votes": {
+    "eiHS5Hr0EF": 2
+   }
+  },
+  "GCBarometerManager": {
+   "renamed": "IqaJg5XI",
+   "votes": {
+    "IqaJg5XI": 3
+   }
+  },
+  "GCInternetChecker": {
+   "renamed": "o6K9bZgJUcEw",
+   "votes": {
+    "o6K9bZgJUcEw": 1
+   }
+  },
+  "GCAccelerometerManager": {
+   "renamed": "vCUfCcpMw",
+   "votes": {
+    "vCUfCcpMw": 2
+   }
+  },
+  "GeoComplyClientHelper": {
+   "renamed": "XZAEh2mdoaa",
+   "votes": {
+    "XZAEh2mdoaa": 1
+   }
+  },
+  "GCLicenseOperation": {
+   "renamed": "gD1sFC81",
+   "votes": {
+    "gD1sFC81": 1
+   }
+  },
+  "GCConfigurationReader": {
+   "renamed": "SrPyuZT4hvF",
+   "votes": {
+    "SrPyuZT4hvF": 1
+   }
+  },
+  "GCRiskSentryDataConfigParser": {
+   "renamed": "yV4HX86vI4",
+   "votes": {
+    "yV4HX86vI4": 1
+   }
+  },
+  "GCExtraInfoOperation": {
+   "renamed": "KH__vwwiWFwf",
+   "votes": {
+    "KH__vwwiWFwf": 1
+   }
+  },
+  "GCWifiInfoOperation": {
+   "renamed": "htjng8p7bDwx",
+   "votes": {
+    "htjng8p7bDwx": 1
+   }
+  },
+  "GCLatencyCollector": {
+   "renamed": "WbJlP_oLGXn1",
+   "votes": {
+    "WbJlP_oLGXn1": 2
+   }
+  },
+  "GCDebuggerDetectionOperation": {
+   "renamed": "SQX9IBYpya",
+   "votes": {
+    "SQX9IBYpya": 1
+   }
+  }
+ },
+ "selectors": {
+  "Ud3pPc1LRmo": "internalStartWithConfigurationData:",
+  "z8B5w9bdx": "storeFeatures:",
+  "kygxwvjIBmZ": "fetchAndProcessConfigWithCompletion:",
+  "sT_IlPKD_BLw": "getConfiguration",
+  "WpoHIF2Are5": "informDelegateWhenNetworkUp",
+  "q0R3nhVjUHe5": "logLearnedWords",
+  "voniGaQ9": "logInformation",
+  "WdpMVCeaS": "triggerInitialCollection",
+  "Q1BVh4u1U": "geoLocationRequestOperationDidFinishWithResponse:",
+  "QLT6sM69": "didFinishedBeaconsScanWithResultDictionary:",
+  "mgf0egsI": "retrieveWarmUpLocation:selectedLocationIndex:",
+  "SW_EkMEwy9v": "scanBeaconsDataWithAdditionalInfoDict:",
+  "oWHOGDoVz1": "startUpdating",
+  "cVAd0xEPsr": "locationUpdate",
+  "kAU8IgDBH": "cachedLicense",
+  "EvPcAQqEh": "saveToPersistentCache:expiryDate:",
+  "yMXENXZlB": "attemptSDKAutoTriggerGeolocationForSuspiciousActivity:forActivityType:",
+  "IrRjHeOOR": "loadCachedLicenseIfValid",
+  "DiCqmTiljaV": "startWithConfig:",
+  "o4sEihZs": "handleConfigErrorAndComplete:license:myGeneration:completion:",
+  "B3rT3l6T": "check602Error",
+  "EsgEkEBP": "collectAppInfoPlist",
+  "agESAJnf5": "retryPostingPackageWithCloudResponse:",
+  "dpJYzBPH": "handleErrorForInvalidGeolocateInForIndoor:shouldCollectNoneErrorLog:logInfo:code:",
+  "E7er_0G4": "askDelegatesForCancellingRequest",
+  "mc3awDuzvD": "updateCacheExpiryDate:",
+  "B0MYwZgCek": "didProcessPacketSuccessfullyWithPackageResponse:engineCallingTimestamp:",
+  "mwhw9yBEO55j": "finishWithDict:",
+  "ZUNybj1Qrntf": "willRetryBecauseOfNetworkError",
+  "AA1Z58GK5x": "getNetworkSSIDInfo:",
+  "pUuz2uK0eId": "packageSubmissionOperationDidFailedWithError:locationExpired:hasServerResponse:serverErrorCode:",
+  "rnwV366A6O": "stunClient:didReceiveAddress:",
+  "UbDca0iGyM": "handleAcknowlegement",
+  "N8gqF72ozq": "amICancelled",
+  "yVQLQSYU54hJ": "clearCache",
+  "T93rt457h4": "handleScanningBeaconsWithConfig:beaconScanningResultCompletion:",
+  "YrdOfYR06w": "stunClient:didFailWithError:",
+  "YoimomBiOvY": "didConfigurationCancelled",
+  "m7_sIjzX3": "scheduleSingleDeltaSubmission",
+  "J48MorVVJXh": "saveLogToLoggerWithKey:logDate:",
+  "setB4OC6mJeKwR9:": "setConfig:",
+  "jCwpQTw16": "postPacketV1:withPackageDataService:retransmissionsCount:varsPool:",
+  "d75ZKb1qIeed": "internalLocationManager:didChangeAuthorizationStatus:",
+  "TeoldM4h": "triggerBeaconUpdatingWithConfigs:",
+  "oICAxbrJlL3t": "sendEncryptedJSON:url:jwtToken:requestId:timeout:retries:attemptNumber:aesKey:completion:",
+  "N4KjQmpe": "startPingTimerWithPingInterval:",
+  "FCy7s8q2112": "completeOperation",
+  "CWw_resAcOx": "recordLogsForRMT1",
+  "zl4UT_vYxse": "loadLicenseWithRetry:completion:",
+  "eIigcouo": "internalCancelCurrentGeolocationReason:details:completion:",
+  "CJCzzSDnQI": "handleResultOfAuthChallengeDetector:isConnectionError:responseData:response:error:completion:",
+  "njDiGDfE": "addLocationIntoList:",
+  "pbTyaNaHhV": "recordTooLongFromGeolocationStartToEngineEndLog",
+  "ucjNJCY0": "postPacketV2:withPackageDataService:retransmissionsCount:varsPool:",
+  "ttgKHvHiu": "postCollectDataNotificationIfNeeded",
+  "iGLPSf9P": "informBeaconsResultError:",
+  "jcKXXx7D": "networkStateChangeTimeout",
+  "Q0KfWSpdq": "informGeolocationResultError:",
+  "zRkqR05rY7YO": "loadMyIpAddress",
+  "mSlaSGYBWqj": "cancelAllRequests",
+  "yusJyb_Lcq01": "initializeWithCompletion:",
+  "gVtG3DYy": "reloadWithCompletion:",
+  "r2ykrNdgny5": "scheduleTimerForRegeolocateIn:",
+  "kc0a6xnSnY": "loadConfigWithURL:requestBody:jwtToken:timeout:retries:attemptNumber:completion:",
+  "EgGEFlo5": "hasOperatorAkeyChanged:",
+  "f88R7U56y": "didProcessPacketFailed:hasServerResponse:serverErrorCode:",
+  "SeOPLrgdk": "endLogForGeolocationFailed:",
+  "k8lAd_a3peZ": "requestConfigurationDataWithLicense:cachedConfiguration:retryTimes:maxRetryTimes:completion:",
+  "T1O2hhIwXA": "informNetworkDownDelegate",
+  "pULjelq9jf0X": "recordApplicationStateLog",
+  "aEN5uCOi": "canOpenPort:",
+  "RcNP9PZI5ouo": "overallTimerDidExpire",
+  "De_ONa6g2QKm": "restartWithOperatorLicenseData:completion:",
+  "eyqtaB7V4": "generateDeltaPayloadWithConfigs:",
+  "qLoyDU5Gq": "waitingForNetworkAvailableWithTimeout:andDelegate:",
+  "Qi_z8NOUmK3": "initOverallTimerAndStartScanningLocationBeacon",
+  "kTe_JcGdO": "handleWaitingForLocationPermissionGrantedWithCompletion:",
+  "HFgElobk6gWg": "retrieveLicenseDataWithError:",
+  "pdQFwNq4PZHv": "fetchAndDecryptLicenseWithCompletion:",
+  "KlHD_BjWmFn1": "getNetworkSSIDInfoUsingNEHotspotNetworkEnhanced:",
+  "zdBygYw7": "stopWithError:",
+  "PemfLTgFvX6Y": "locatingTimerDidExpire",
+  "r2JVZLVccGRy": "tryToParseToDictFromData:aesKeyData:packageDataService:",
+  "U44Dx7IE12": "generateFullPayload",
+  "nUHgXoWbkzs": "loadLicenseWithCompletion:",
+  "yquEPSFVL": "applicationIsAppAndOnForeground",
+  "KbGKwC4YDTn": "clearCacheConfigGeoReqIfNeeded:license:",
+  "OGylvl7r0B8": "stopCollection",
+  "NsZhRuKuOq": "startMyIpService",
+  "hANznBdE_": "startSubmissionScheduler",
+  "sIDf_AuCdlex": "checkScanningConditionsWithCompletion:",
+  "dyEQZkTFFQZF": "shouldUpdateBestLocation:",
+  "gGE8fJJW": "netAssociationDidReport:",
+  "bMh3tIIW41Dr": "cancelOngoingInitialization",
+  "YrV5ghjE2ZH": "loadConfigurationWithLicense:completion:",
+  "ebrBisiZkOZO": "recordBeaconEvent:withAdditionalInfoDict:sequence:",
+  "J5NuAjd9": "persistValidCacheLatestLicenseTimeFromConfig:",
+  "fwqgQzxl1Fi": "internalStartUpdating:",
+  "KKzBQw4n2U": "stopCompletelyAfterNetworkRetryExhausted",
+  "wElgnnrKWRsJ": "loadConfigWithURL:requestBody:jwtToken:timeout:retries:completion:",
+  "tbUQH194e": "submissionIntervalTimerFired",
+  "QM0e9LHI0l": "handleCloudResponse:withConfiguration:",
+  "GgkU_IiSdd": "collectOSHistoryWithConfiguration:",
+  "Dcg6u8jjCQ2": "suspiciousActivityDetectorRequestsGeolocation:forActivityType:",
+  "AyfqFxnX5YQm": "handleMaxRetriesExceeded",
+  "OeZk7btP": "didConfigurationUpdated:",
+  "HX1O6_EpUy": "handleServerErrorRetry:httpStatusCode:",
+  "a4RqVaDVOy": "configurationOperationDidFailedWithError:serverErrorCode:",
+  "uHNIcNOo9v_0": "scanWifiDataWithAdditionalInfoDict:",
+  "XhpMn8_4YfG": "getHostInfosUsingIPFamily:",
+  "MFgtiDJTRM": "saveUsedUserList:",
+  "cENY9B4XhZdZ": "didProcessPacketCancelledWithResponse:",
+  "IpQnNfNj6": "retrieveConfigDataWithCompletion:",
+  "BDOSJI9j": "handleSubmissionResponse:httpStatusCode:error:isSnapshot:",
+  "fHALFPcT": "persistLicenseCacheTTLFromConfig:",
+  "PklxJoYq": "loadFromPersistentCache",
+  "setYYffTBBE:": "setLicense:",
+  "zyl9MaVMun8": "intervalTimerFiredForDataTypes:",
+  "GBXv96nvyWF": "scheduleIntervalTimers",
+  "Ea2zHrp9ek": "startIntervalTimersAfterFirstSubmission",
+  "r1SqtEFiF5NK": "updateSSLChallengeInfo",
+  "BaYYTOcbY": "initializeViaInitializer",
+  "EVmFtMpQ": "handleScanningError:",
+  "FJue4fTL80": "loadCommonConfigFlow:completion:",
+  "FeGISKJ0D": "detectBluetoothWithLongestWaitingTime:",
+  "rIhVquuTOk4p": "applicationWillEnterForeground",
+  "fVo2aszl": "permissionTimerExpired",
+  "Qp61VP06j": "parseCertificatesForProtectionSpace:",
+  "ZRVb0jyvRX5": "submitLogForStopWithError:",
+  "j6oDnkEo": "suppressAndScheduleStepUpFollowUpForResponse:",
+  "vONIAh_aGtk": "askAuthorization",
+  "rVf0lnQM3_": "checkInternetWithCompletion:",
+  "GMewq_Do": "shouldTrustProtectionSpace:",
+  "WwoRuFyRO65": "initiateFallBackInfoWithVarPool:",
+  "qpQdmubV": "handleJWTExpired",
+  "KBHeOShbrCi1": "logForSecondUUIDWithMoment:",
+  "yBQAj_ok": "checkingConfigurationOperationDidFinishWithConfiguration:",
+  "QgLLVqMEHl3r": "collectDataForTypes:riskSentryConfig:withCompletion:",
+  "r73MGnQY": "getCommonConfigWithBootstrapLicense:myGeneration:completion:",
+  "D6hiJAtrj6QT": "didProcessGeolocationExpiredWithError:",
+  "Ur3HgubfF6RU": "completeOperationWithGeolocationExpiredError:",
+  "Y6b6Qb5qkcfh": "internalStopBeaconUpdatingWithError:",
+  "h0vhka7JPwM": "initPermissionTimer",
+  "VxeuAGtnxIs": "notifyIPChangeInfo:",
+  "uEmTzTOjq1RB": "retryPostGeoPacketWithFallBackInfo:cloudResponse:",
+  "fFDVcSuz": "packageSubmissionOperationDidFinishWithResult:recordedLocations:",
+  "N2em2EVzuZ": "loadOperatorConfigWithLicenseData:completion:",
+  "CslwW6aeWl2M": "fetchWifiDictLegacy",
+  "ZJNHx_MEvv": "removeTypesFromTracking:",
+  "CDgQM56KvG3F": "handleConfigChanged",
+  "aOz8jKDh": "firstSubmissionTimerFired",
+  "GNWZPJHPBd": "loadConfigurationFromBOWithLicense:retryTimes:completion:",
+  "qT1yaIsWJUrX": "collectionScheduler:didTriggerIntervalCollectionForDataTypes:",
+  "ydrliZ7_bk": "calculateNextLocationRequestInterval:varsPool:logger:completion:",
+  "IjouTyvg8w": "createAssociations",
+  "gW5mmbdzrItN": "updateExternalIpAddress:httpsACArray:",
+  "fFeaVFBcw3": "applicationDidEnterBackground",
+  "tAmD7GiZf1eB": "licenseOperationDidFinishWithResult:",
+  "sSVIESD2": "didConfigurationUpdateFailed:serverErrorCode:",
+  "s32q7Lh_E": "clearAllCaches",
+  "voOb1AnBUJT": "executeRequestGeolocation:timeout:",
+  "Jt9r2L1LtQTE": "applicationWillResignActive",
+  "RcGzl6nI3": "handlingLocationServiceStatus:completion:",
+  "frdy6GnX": "internalStopUpdating:",
+  "aesFAsJJrty": "cancelAllRequestsWithError:",
+  "tFidYgvR5jEB": "stopScheduledCollection",
+  "GM5wHyRLXzJ": "completeSuccessfullyWithLicense:config:myGeneration:completion:",
+  "J4JtItx0IVjt": "starCollectingAndSubmitLatencyDataWithCompletion:",
+  "dD2UTrybUBxh": "recordTooLongFromGeolocationStartToEndLog",
+  "W8bxrY_EXU8Y": "fireStepUpAutoTriggeredGeolocation",
+  "ViKR10J2": "parseConfigString:error:",
+  "mNYSYDLds": "postGeoPacket",
+  "vk5yTy66q9": "buildSubmitPacket",
+  "ryY1x8x4Dpm": "subscribeNotificationForCollectingData",
+  "DGGLGsMi": "handleBluetoothStatusWithCompletion:",
+  "aqWiccNA": "stopCompletelyAfterConsecutiveServerErrorsExhausted",
+  "BfaBbd8fo2": "addNetworkLogs",
+  "uz2AH5XyPJV": "didFinishedLocationRequestWithResultDictionary:",
+  "kefi8oeuf": "logCertificateInfo:",
+  "bMC1yDkY": "applicationDidBecomeActive",
+  "mCImvntiWZ": "recordLogForRMT",
+  "VwKocisJv0LK": "checkDYLDForLibs:",
+  "DBWytTZtu1": "handleResponseData:response:error:completion:",
+  "EtT7vWZjcs": "handleLicenseDataForRiskSentry:",
+  "m4X3X_heaK": "recordEvent:withAdditionalInfoDict:",
+  "ite7dF4vlDB_": "logForThirdUUIDWithMoment:",
+  "mgfCYm9T": "handleCacheConfigurationDataWithError:",
+  "k5taR_PqwuS": "handleNetworkErrorRetry:",
+  "noFX_wAYWYSx": "updateLicenseData:",
+  "HPGzL9Cxv75O": "startDataCollection",
+  "RGX1GeRR": "createFeatureWithType:riskSentryConfig:",
+  "DU2CnsxP": "collectLatencyDataWithConfig:withCompletion:",
+  "dLAhdcGvNeN": "stopMonitor",
+  "xh6ePbTx4wn": "stopCollectLatencyData",
+  "d2J0tCqYIRLR": "fallBackToFlow1WithUnprotected_packet:currentFlow:cloudResponse:",
+  "OEifhhjZZ": "areFeaturesEqual:previous:typeConfig:",
+  "NbCkrvIAyS": "makeANewCLLocationManager",
+  "YlC1NUdrx": "stopAll",
+  "FiNAV1Wplz": "addNewRequestToGroup:",
+  "r8mk0KppMq": "reloadLicenseWithCompletion:",
+  "DnElIkWgwEg": "collectionScheduler:didRequestInitialCollectionForDataTypes:",
+  "yjk9oVc2b7": "getOperatorConfigWithBootstrapLicense:licenseData:myGeneration:completion:",
+  "fX3UWknq_JB": "internalLocationManager:didFailWithError:",
+  "a_yKILT_": "notifyError:",
+  "vYho7qBX7AP3": "startWithCompletion:",
+  "rqBkKPYdg_Z": "startScheduledCollectionWithConfig:",
+  "xpNyJFBs": "networkStatusChange:",
+  "jIPkbpDrxdE": "requestNewConfigurationWithLicense:cachedConfiguration:",
+  "I6vRwrSeu": "internalStart",
+  "i2MionX6Wwtn": "removeTypeFromTracking:",
+  "ucIr8GDKp": "scheduleIntervalTimerForDataTypes:interval:",
+  "tdq8YePUayn": "requestConfigIfNeededWithConfigVersion:",
+  "wbc77qqkrKa0": "locationBufferTimerDidExpire",
+  "DLlkgqLRTHj4": "internalLocationManager:didUpdateLocations:",
+  "Gl1QM4O0CGN": "geoLocationRequestOperationDidFailWithError:shouldWaitFinishAllOperation:subCategory:serverError:",
+  "yHei3A9VjJ0j": "scheduleFirstSubmissionTimer",
+  "CLyS_uxK2": "beaconTimerDidExpire",
+  "AjkleTap": "reloadConfigWithCompletion:",
+  "ewfUY8AAqu": "submitData:url:publicKeyPEM:jwtToken:timeout:retries:completion:",
+  "FMogu7duY": "resolveEffectiveLicenseDataWithCurrent:",
+  "DNgblkrtXnnc": "checkOpenedPort:shouldImprove:",
+  "PAmQ1a_BH": "fetchOperatorConfigWithAkey:configURL:completion:",
+  "setDAWkLtd9B:": "setGCLicenseData:",
+  "TtlquBG5i_": "incrementGenerationSafely",
+  "RtWA3RdO": "informNetworkStartWithInfoToDelegate",
+  "GVaDI8OV9H": "timerExpired",
+  "jRdG7VPkeEU": "resetBestEffortAtLocationIfNeed",
+  "mcTu_1U1J": "available"
+ },
+ "selector_conflicts": {},
+ "blocks": {
+  "sub_4F4F80": [
+   "-[GCRiskSentryManager schedulerDidTriggerSubmissionInterval:]_block_invoke"
+  ],
+  "sub_18B30": [
+   "-[GCConfigurationReader updateExternalIpAddress:httpsACArray:]_block_invoke"
+  ],
+  "sub_5899B0": [
+   "-[GCConfigurationReader updateExternalIpAddress:httpsACArray:]_block_invoke"
+  ],
+  "sub_179F10": [
+   "-[GCBootstrapLicenseManager initializeWithCompletion:]_block_invoke"
+  ],
+  "sub_17634C": [
+   "-[GCGeoPacketProcessor postPacketV2:withPackageDataService:retransmissionsCount:varsPool:]_block_invoke_2"
+  ],
+  "sub_405D48": [
+   "-[GCRiskSentryInitializer loadOperatorConfigWithLicenseData:myGeneration:completion:]_block_invoke"
+  ],
+  "sub_2F3B54": [
+   "-[GCNearbyBeaconScanner triggerBeaconUpdatingWithConfigs:]_block_invoke_2"
+  ],
+  "sub_49A060": [
+   "-[GCRiskSentryManager handleConfigChanged]_block_invoke_2"
+  ],
+  "sub_6BB438": [
+   "-[GCAbsoluteBarometerManager start]_block_invoke"
+  ],
+  "sub_2784DC": [
+   "-[GCRiskSentryInitializer loadLicenseAndConfigWithCompletion:completion:]_block_invoke_3"
+  ],
+  "sub_329F48": [
+   "-[GCRiskSentryDataPool commitChanges]_block_invoke"
+  ],
+  "sub_333D98": [
+   "-[GeoComplyClientInternal applicationDidEnterBackground]_block_invoke"
+  ],
+  "sub_35C8C8": [
+   "-[GeoComplyClientInternal internalCancelCurrentGeolocationReason:details:completion:]_block_invoke"
+  ],
+  "sub_443168": [
+   "-[GeoComplyClientInternal stopUpdating]_block_invoke"
+  ],
+  "sub_5EC704": [
+   "-[GCNearbyBeaconScanner startBeaconUpdatingWithDelegate:]_block_invoke"
+  ],
+  "sub_16C2C": [
+   "-[GCRiskSentryManager collector:didStartInitialCollectionWithDataTypes:]_block_invoke"
+  ],
+  "sub_6E7C6C": [
+   "-[GCAuthChallengeDetector detectWithURL:httpsCAArray:timeout:completion:]_block_invoke"
+  ],
+  "sub_5E32B0": [
+   "-[GCRiskSentryManager restartWithOperatorLicenseData:completion:]_block_invoke_3"
+  ],
+  "sub_44188": [
+   "-[GeoComplyClientInternal suppressAndScheduleStepUpFollowUpForResponse:]_block_invoke_2"
+  ],
+  "sub_896A4": [
+   "-[GCRiskSentryConfigManager fetchOperatorConfigWithAkey:configURL:completion:]_block_invoke"
+  ],
+  "sub_2A7E1C": [
+   "-[GCLatencyCollector waitForTotallyFinishingAllExcutingOperatorWithCompletion:]_block_invoke"
+  ],
+  "sub_57EE80": [
+   "-[GCRiskSentryDataPool storeFeatures:forDataType:withConfig:]_block_invoke"
+  ],
+  "sub_6C6960": [
+   "-[GCNetworkStatusMonitor getNetworkSSIDInfoUsingNEHotspotNetworkEnhanced:]_block_invoke"
+  ],
+  "sub_5D955C": [
+   "-[GCRiskSentryConfigNetworkLoader loadConfigWithURL:requestBody:jwtToken:timeout:retries:attemptNumber:completion:]_block_invoke"
+  ],
+  "sub_15B480": [
+   "-[GCRiskSentryInitializer reloadWithCompletion:]_block_invoke_2"
+  ],
+  "sub_5F650": [
+   "-[GCRiskSentryInitializer reloadWithCompletion:]_block_invoke_2"
+  ],
+  "sub_294A14": [
+   "-[GCRiskSentryManager stopWithCompletion:]_block_invoke"
+  ],
+  "sub_265A0": [
+   "-[GCRiskSentryManager initializeViaInitializer]_block_invoke_2"
+  ],
+  "sub_46311C": [
+   "-[GCBootstrapLicenseManager fetchAndDecryptLicenseWithCompletion:]_block_invoke"
+  ],
+  "sub_44017C": [
+   "-[GCRiskSentryInitializer loadLicenseAndConfigWithCompletion:completion:]_block_invoke"
+  ],
+  "sub_171B30": [
+   "-[GCInternetChecker checkInternetWithCompletion:]_block_invoke"
+  ],
+  "sub_433824": [
+   "-[GCInternetChecker checkInternetWithCompletion:]_block_invoke"
+  ],
+  "sub_1A3D40": [
+   "-[GCMagnetometerManager start]_block_invoke"
+  ],
+  "sub_31598": [
+   "-[GCRSWifiInfoOperation startTimeoutTimer]_block_invoke"
+  ],
+  "sub_2FD0B0": [
+   "-[GCBarometerManager start]_block_invoke"
+  ],
+  "sub_407D68": [
+   "-[GCConfigurationReader syncWithAttemptCount:maxAttempts:licenseData:]_block_invoke"
+  ],
+  "sub_4EEE8C": [
+   "-[GCConfigurationReader syncWithAttemptCount:maxAttempts:licenseData:]_block_invoke"
+  ],
+  "sub_68C164": [
+   "-[GCConfigurationReader syncWithAttemptCount:maxAttempts:licenseData:]_block_invoke"
+  ],
+  "sub_184058": [
+   "-[GCRiskSentryManager startWithCompletion:]_block_invoke"
+  ],
+  "sub_580E40": [
+   "-[GCRiskSentryInitializer initializeWithCompletion:]_block_invoke",
+   "-[GCRiskSentryInitializer initializeWithCompletion:]_block_invoke_2"
+  ],
+  "sub_6EDD0C": [
+   "-[GCRiskSentryDataCollector triggerInitialCollection]_block_invoke"
+  ],
+  "sub_697388": [
+   "-[GCNearbyBeaconScanner locationManager:didChangeAuthorizationStatus:]_block_invoke_2"
+  ],
+  "sub_40302C": [
+   "-[GeoComplyClientInternal setLicense:error:]_block_invoke"
+  ],
+  "sub_10DE04": [
+   "-[GCWifiInfoOperation collectWifiInfoAsyncWithTimeout:]_block_invoke"
+  ],
+  "sub_2AD618": [
+   "-[GCWifiInfoOperation collectWifiInfoAsyncWithTimeout:]_block_invoke"
+  ],
+  "sub_8897C": [
+   "-[GCCacheConfigurationManager requestNewConfigurationWithLicense:cachedConfiguration:]_block_invoke"
+  ],
+  "sub_2FFA58": [
+   "-[GCRiskSentryInitializer reloadWithCompletion:]_block_invoke"
+  ],
+  "sub_2AB70": [
+   "-[GCRiskSentryDataCollector collectionScheduler:didTriggerIntervalCollectionForDataTypes:]_block_invoke"
+  ],
+  "sub_2C3D60": [
+   "-[GCRiskSentryDataCollector collectDataForTypes:riskSentryConfig:withCompletion:]_block_invoke"
+  ],
+  "sub_27840": [
+   "-[GCGeoPacketProcessor postPacketV1:withPackageDataService:retransmissionsCount:varsPool:]_block_invoke_2"
+  ],
+  "sub_50BB6C": [
+   "-[GCRiskSentryInitializer loadOperatorConfigWithLicenseData:myGeneration:completion:]_block_invoke_2"
+  ],
+  "sub_4E360": [
+   "-[GCRiskSentryInitializer loadCommonConfigFlow:completion:]_block_invoke_2"
+  ],
+  "sub_3D5894": [
+   "-[GCNetwork602ErrorOperation check602Error]_block_invoke"
+  ],
+  "sub_5F6138": [
+   "-[GCNetwork602ErrorOperation check602Error]_block_invoke"
+  ],
+  "sub_18729C": [
+   "-[GCRiskSentryManager collector:didCompleteFeatureCollection:forDataType:error:]_block_invoke"
+  ],
+  "sub_42744": [
+   "-[GCRiskSentryManager schedulerDidTriggerSnapshotSubmission:]_block_invoke"
+  ],
+  "sub_286D50": [
+   "-[GeoComplyClientInternal postCollectDataNotificationWithEventName:configValue:]_block_invoke"
+  ],
+  "sub_497FC": [
+   "-[GCConfigurationReader syncWithAttemptCount:maxAttempts:licenseData:]_block_invoke_2"
+  ],
+  "sub_18CCE0": [
+   "-[GCLatencyBasedDetector loadConfigurationFromBOWithLicense:retryTimes:completion:]_block_invoke"
+  ],
+  "sub_348978": [
+   "-[GCNearbyBeaconScanner handleScanningBeaconsWithConfig:beaconScanningResultCompletion:]_block_invoke_2"
+  ],
+  "sub_667828": [
+   "-[GCNearbyBeaconScanner handleScanningBeaconsWithConfig:beaconScanningResultCompletion:]_block_invoke_2"
+  ],
+  "sub_2F0004": [
+   "-[GeoComplyClientInternal suppressAndScheduleStepUpFollowUpForResponse:]_block_invoke"
+  ],
+  "sub_2727DC": [
+   "-[GCLatencyBasedDetector handleCollectDataEventNotification:]_block_invoke_2"
+  ],
+  "sub_1AB2CC": [
+   "-[GCPackageSubmissionOperation postGeoPacket]_block_invoke"
+  ],
+  "sub_37B3D8": [
+   "-[GCGeoPacketProcessor postPacketV1:withPackageDataService:retransmissionsCount:varsPool:]_block_invoke"
+  ],
+  "sub_6E1C1C": [
+   "-[GCGeoPacketProcessor postPacketV1:withPackageDataService:retransmissionsCount:varsPool:]_block_invoke"
+  ],
+  "sub_43DFE8": [
+   "-[GCGeoPacketProcessor postPacketV2:withPackageDataService:retransmissionsCount:varsPool:]_block_invoke"
+  ],
+  "sub_32A760": [
+   "-[GCLatencyBasedDetector starCollectingAndSubmitLatencyDataWithCompletion:]_block_invoke"
+  ],
+  "sub_2912BC": [
+   "-[GCRiskSentryManager collector:didStartIntervalCollectionWithDataTypes:]_block_invoke"
+  ],
+  "sub_468EB0": [
+   "-[GCRSWifiInfoOperation start]_block_invoke"
+  ],
+  "sub_35F5BC": [
+   "-[GCRiskSentryManager restartWithOperatorLicenseData:completion:]_block_invoke_2"
+  ],
+  "sub_3D00E4": [
+   "-[GCNearbyBeaconScanner handleScanningBeaconsWithConfig:beaconScanningResultCompletion:]_block_invoke"
+  ],
+  "sub_6C526C": [
+   "-[GCNearbyBeaconScanner handleScanningBeaconsWithConfig:beaconScanningResultCompletion:]_block_invoke"
+  ],
+  "sub_112464": [
+   "-[GCRiskSentryConfigManager fetchAndProcessConfigWithCompletion:]_block_invoke"
+  ],
+  "sub_55793C": [
+   "-[GCBootstrapLicenseCDNLoader loadLicenseWithRetry:completion:]_block_invoke"
+  ],
+  "sub_2C1F94": [
+   "-[GCRiskSentryInitializer loadCommonConfigFlow:completion:]_block_invoke"
+  ],
+  "sub_295E64": [
+   "-[GCMyIPService handleCloudResponse:withConfiguration:]_block_invoke"
+  ],
+  "sub_280694": [
+   "-[GCRiskSentryDataPool clearAll]_block_invoke"
+  ],
+  "sub_576E18": [
+   "-[GCRiskSentryDataSubmitter sendEncryptedJSON:url:jwtToken:requestId:timeout:retries:attemptNumber:aesKey:completion:]_block_invoke"
+  ],
+  "sub_3FCA94": [
+   "-[GCMyIPService loadConfigurationFromBOWithLicense:retryTimes:completion:]_block_invoke"
+  ],
+  "sub_28D490": [
+   "-[GCAccelerometerManager start]_block_invoke"
+  ],
+  "sub_15818": [
+   "-[GCGyroscopeManager start]_block_invoke"
+  ],
+  "sub_30D88": [
+   "-[GCRiskSentryInitializer initializeWithCompletion:]_block_invoke"
+  ],
+  "sub_496B68": [
+   "-[GCNearbyBeaconScanner loadConfigurationFromBOWithLicense:retryTimes:completion:]_block_invoke"
+  ]
+ },
+ "c_funcs": {
+  "sub_58D5B0": [
+   "-[GCRiskSentryResponseDecryptor decryptConfigFromJSON:aesKey:error:]"
+  ],
+  "sub_A3F54": [
+   "-[GCRiskSentryRequestEncryptor encryptAESKey:withPublicKeyPEM:error:]",
+   "-[GCRiskSentryRequestEncryptor encryptOperatorConfigRequestWithSDKVersion:solution:configKeys:akey:configURL:applicationId:applicationVersion:publicKeyPEM:error:]"
+  ],
+  "sub_382378": [
+   "-[GCRiskSentryResponseDecryptor decryptErrorInforFromJSON:error:]"
+  ],
+  "sub_1B5A00": [
+   "-[GCRiskSentryRequestEncryptor encryptDataSubmissionWithProtobuf:publicKeyPEM:error:]",
+   "-[GCRiskSentryResponseDecryptor decryptProtobufFromJSON:aesKey:error:]"
+  ]
+ }
+}
